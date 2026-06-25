@@ -1,0 +1,1009 @@
+[
+  {
+    "id": "q001",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 1,
+    "subject": "Anatomy",
+    "topic": "Head and Neck",
+    "subtopic": "Jugular Foramen",
+    "question": "Image below highlights jugular foramen. Which of the following structures does NOT pass through the marked structure 'A'?",
+    "options": {
+      "A": "Glossopharyngeal nerve",
+      "B": "Accessory nerve",
+      "C": "Vagus nerve",
+      "D": "Hypoglossal nerve"
+    },
+    "correct": "D",
+    "explanation": "The jugular foramen transmits three cranial nerves: CN IX (glossopharyngeal), CN X (vagus), and CN XI (accessory/spinal accessory), along with the internal jugular vein and inferior petrosal sinus. The hypoglossal nerve (CN XII) does NOT pass through the jugular foramen — it exits the skull through the hypoglossal canal, a separate foramen anteromedial to the jugular foramen.",
+    "pearl": "Jugular foramen: CN IX, X, XI + IJV. Hypoglossal (CN XII) exits via its own hypoglossal canal.",
+    "why_wrong": {
+      "A": "Glossopharyngeal (CN IX) passes through the jugular foramen as part of the anterior compartment.",
+      "B": "Accessory nerve (CN XI) passes through the jugular foramen in the posterior compartment.",
+      "C": "Vagus nerve (CN X) passes through the jugular foramen with its superior and inferior ganglia."
+    },
+    "subjects_contribution": {
+      "Anatomy": 95,
+      "Physiology": 5
+    },
+    "recall_anchor": "Anatomy",
+    "reasoning_anchor": "Anatomy",
+    "verdict": "true_subject",
+    "verdict_explanation": "Both recall and reasoning anchors are Anatomy. Jugular foramen contents are pure anatomical knowledge from BD Chaurasia.",
+    "reference": "BD Chaurasia's Human Anatomy — Head and Neck, Jugular Foramen",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["high-yield", "cranial-foramina", "skull-base"],
+    "has_image": true,
+    "image_category": "anatomy_diagram",
+    "image_status": "pending",
+    "image_url": "",
+    "image_credit": "",
+    "image_alt": "Base of skull diagram showing jugular foramen highlighted, with structure 'A' indicating the foramen or one of its compartments — anterior compartment (CN IX, inferior petrosal sinus) and posterior compartment (CN X, XI, IJV)",
+    "answer_source": "official"
+  },
+  {
+    "id": "q002",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 2,
+    "subject": "Anatomy",
+    "topic": "Embryology",
+    "subtopic": "Aortic Arch Development",
+    "question": "The defect shown in image relates to which of the following?",
+    "options": {
+      "A": "Left 4th aortic arch",
+      "B": "Right 4th aortic arch",
+      "C": "Left 6th aortic arch",
+      "D": "Right 6th aortic arch"
+    },
+    "correct": "B",
+    "explanation": "The right 4th aortic arch normally forms the proximal right subclavian artery. A defect (regression or anomalous persistence) of the right 4th arch leads to anomalies such as aberrant right subclavian artery (arteria lusoria), which passes posterior to the esophagus causing dysphagia lusoria. The left 4th arch persists as the definitive aortic arch itself, the left 6th arch forms the ductus arteriosus, and the right 6th arch normally regresses completely.",
+    "pearl": "Aberrant right subclavian artery (dysphagia lusoria) = right 4th aortic arch defect. Causes posterior esophageal compression.",
+    "why_wrong": {
+      "A": "Left 4th aortic arch persists normally as the definitive aortic arch. Its defect causes interruption of the aortic arch.",
+      "C": "Left 6th arch forms the ductus arteriosus (proximal portion = left pulmonary artery, distal = ductus arteriosus).",
+      "D": "Right 6th arch normally regresses completely; its abnormal persistence would form a right-sided ductus arteriosus."
+    },
+    "subjects_contribution": {
+      "Anatomy": 90,
+      "Physiology": 10
+    },
+    "recall_anchor": "Anatomy",
+    "reasoning_anchor": "Anatomy",
+    "verdict": "true_subject",
+    "verdict_explanation": "Aortic arch development is classic embryological anatomy from BD Chaurasia/Langman. Both anchors are Anatomy.",
+    "reference": "BD Chaurasia's Human Anatomy — Embryology, Aortic Arches; Langman's Medical Embryology",
+    "years_appeared": [2025],
+    "difficulty": "Hard",
+    "tags": ["embryology", "aortic-arch", "vascular-anomaly"],
+    "has_image": true,
+    "image_category": "anatomy_diagram",
+    "image_status": "pending",
+    "image_url": "",
+    "image_credit": "",
+    "image_alt": "Diagram showing aortic arch development with the defect related to right 4th aortic arch — likely depicting aberrant right subclavian artery or vascular ring causing esophageal compression",
+    "answer_source": "official"
+  },
+  {
+    "id": "q003",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 3,
+    "subject": "Anatomy",
+    "topic": "Head and Neck",
+    "subtopic": "Cranial Nerve Fiber Components",
+    "question": "Which of the following is NOT carried by the structure marked 'A' in the image?",
+    "options": {
+      "A": "GSA",
+      "B": "GVA",
+      "C": "GSE",
+      "D": "GVE"
+    },
+    "correct": "C",
+    "explanation": "Answer inferred — verify against official key. Mixed cranial nerves such as CN IX (glossopharyngeal) and CN X (vagus) carry GSA (General Somatic Afferent), GVA (General Visceral Afferent), and GVE (General Visceral Efferent/parasympathetic) but do NOT carry GSE (General Somatic Efferent). GSE fibers are exclusive to pure motor cranial nerves innervating skeletal muscles derived from somites: CN III, IV, VI (extraocular muscles), and CN XII (tongue intrinsic muscles). Based on context (adjacent questions about jugular foramen), the marked structure is most likely CN IX or CN X.",
+    "pearl": "GSE fibers = only CN III, IV, VI, XII (somite-derived muscles). Mixed cranial nerves (VII, IX, X) do NOT carry GSE.",
+    "why_wrong": {
+      "A": "GSA (General Somatic Afferent) is carried by CN IX and X for cutaneous sensation (e.g., posterior auricle, external auditory meatus).",
+      "B": "GVA (General Visceral Afferent) is carried by CN IX and X for visceral sensation from pharynx and thoracoabdominal viscera.",
+      "D": "GVE (General Visceral Efferent) = parasympathetic preganglionic fibers, carried by CN III, VII, IX, and X."
+    },
+    "subjects_contribution": {
+      "Anatomy": 90,
+      "Physiology": 10
+    },
+    "recall_anchor": "Anatomy",
+    "reasoning_anchor": "Anatomy",
+    "verdict": "true_subject",
+    "verdict_explanation": "Cranial nerve fiber components are pure anatomy from BD Chaurasia. Both anchors are Anatomy.",
+    "reference": "BD Chaurasia's Human Anatomy — Head and Neck, Cranial Nerves and Fiber Components",
+    "years_appeared": [2025],
+    "difficulty": "Hard",
+    "tags": ["cranial-nerves", "fiber-types", "functional-components"],
+    "has_image": true,
+    "image_category": "anatomy_diagram",
+    "image_status": "pending",
+    "image_url": "",
+    "image_credit": "",
+    "image_alt": "Diagram showing a cranial nerve (likely CN IX glossopharyngeal or CN X vagus) with structure 'A' marked — illustrating the nerve's course from skull base through jugular foramen",
+    "answer_source": "inferred"
+  },
+  {
+    "id": "q004",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 4,
+    "subject": "Anatomy",
+    "topic": "Embryology",
+    "subtopic": "Umbilical Cord",
+    "question": "What are the contents of the umbilical cord?",
+    "options": {
+      "A": "2 arteries, 2 veins",
+      "B": "1 artery, 2 veins",
+      "C": "2 arteries, 1 vein",
+      "D": "1 artery, 1 vein"
+    },
+    "correct": "C",
+    "explanation": "The umbilical cord contains 2 umbilical arteries and 1 umbilical vein, embedded in Wharton's jelly (mucoid connective tissue). The umbilical arteries carry deoxygenated blood from the fetus to the placenta, while the single umbilical vein carries oxygenated blood from the placenta to the fetus. A single umbilical artery (SUA) is a congenital anomaly associated with chromosomal defects and renal malformations.",
+    "pearl": "Umbilical cord: 2 arteries (deoxygenated, fetus→placenta) + 1 vein (oxygenated, placenta→fetus).",
+    "why_wrong": {
+      "A": "2 arteries + 2 veins is incorrect; there is only one umbilical vein carrying oxygenated blood from placenta.",
+      "B": "1 artery + 2 veins reverses the normal arterial count; the cord always has 2 arteries.",
+      "D": "1 artery + 1 vein is the pattern of a single umbilical artery anomaly (SUA), not the normal cord."
+    },
+    "subjects_contribution": {
+      "Anatomy": 90,
+      "Physiology": 10
+    },
+    "recall_anchor": "Anatomy",
+    "reasoning_anchor": "Anatomy",
+    "verdict": "true_subject",
+    "verdict_explanation": "Umbilical cord contents is factual embryology from BD Chaurasia/Langman. Both anchors are Anatomy.",
+    "reference": "BD Chaurasia's Human Anatomy — Embryology, Umbilical Cord; Langman's Medical Embryology",
+    "years_appeared": [2025],
+    "difficulty": "Easy",
+    "tags": ["high-yield", "embryology", "umbilical-cord", "frequently-repeated"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q005",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 5,
+    "subject": "Anatomy",
+    "topic": "Lower Limb",
+    "subtopic": "Lateral Cutaneous Nerve of Thigh",
+    "question": "What is the root value responsible for Meralgia paresthetica?",
+    "options": {
+      "A": "T12 and L1",
+      "B": "L2 and L3",
+      "C": "L2, L3 and L4",
+      "D": "L1 and L2"
+    },
+    "correct": "B",
+    "explanation": "Meralgia paresthetica is caused by entrapment of the lateral cutaneous nerve of the thigh (LCNT), also called the lateral femoral cutaneous nerve. This nerve arises from the posterior divisions of L2 and L3. It passes under or through the inguinal ligament near the anterior superior iliac spine, where it is prone to compression (tight belts, obesity, pregnancy). The condition causes burning pain and paresthesia over the anterolateral thigh with no motor deficit.",
+    "pearl": "Meralgia paresthetica = LCNT (L2, L3) entrapment at ASIS under inguinal ligament. Pure sensory — no motor loss.",
+    "why_wrong": {
+      "A": "T12 and L1 supply the iliohypogastric and ilioinguinal nerves — they don't cause anterolateral thigh paresthesia.",
+      "C": "L2, L3, L4 is the femoral nerve root value, not the lateral cutaneous nerve of the thigh.",
+      "D": "L1 and L2 corresponds to the genitofemoral nerve territory, not the LCNT."
+    },
+    "subjects_contribution": {
+      "Anatomy": 95,
+      "Physiology": 5
+    },
+    "recall_anchor": "Anatomy",
+    "reasoning_anchor": "Anatomy",
+    "verdict": "true_subject",
+    "verdict_explanation": "Root value of LCNT is pure anatomy recall. Both anchors are Anatomy.",
+    "reference": "BD Chaurasia's Human Anatomy — Lower Limb, Lateral Cutaneous Nerve of Thigh",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["high-yield", "nerve-entrapment", "frequently-repeated", "lower-limb"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q006",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 6,
+    "subject": "Anatomy",
+    "topic": "Lower Limb",
+    "subtopic": "Ankle Ligaments",
+    "question": "A girl presented with foot injury and gave history of forceful eversion of foot. Which of the following structure is affected the most?",
+    "options": {
+      "A": "Anterior talofibular ligament",
+      "B": "Deltoid ligament",
+      "C": "Posterior talofibular ligament",
+      "D": "Calcaneofibular ligament"
+    },
+    "correct": "B",
+    "explanation": "The deltoid ligament is the strong medial collateral ligament of the ankle, spanning from the medial malleolus to the talus, calcaneus, and navicular. It resists eversion of the foot. Forceful eversion strains and can tear the deltoid ligament. Inversion injuries (far more common) tear the lateral ligaments — most commonly the anterior talofibular ligament (ATFL). Deltoid ligament injuries are less frequent but more severe when they occur.",
+    "pearl": "Eversion injury = Deltoid ligament (medial). Inversion injury = ATFL (lateral) — the most common ankle sprain in the body.",
+    "why_wrong": {
+      "A": "ATFL is injured in inversion, not eversion — it is the most commonly sprained ligament overall.",
+      "C": "Posterior talofibular ligament is the strongest lateral ligament and is rarely torn even in severe inversion.",
+      "D": "Calcaneofibular ligament is a lateral ligament injured with inversion, not eversion."
+    },
+    "subjects_contribution": {
+      "Anatomy": 85,
+      "Surgery": 15
+    },
+    "recall_anchor": "Anatomy",
+    "reasoning_anchor": "Anatomy",
+    "verdict": "true_subject",
+    "verdict_explanation": "Ankle ligament anatomy and mechanism of injury is taught in anatomy. Both anchors are Anatomy.",
+    "reference": "BD Chaurasia's Human Anatomy — Lower Limb, Ankle Joint and Ligaments",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["ankle", "ligaments", "sports-injury"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q007",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 7,
+    "subject": "Anatomy",
+    "topic": "Neuroanatomy",
+    "subtopic": "Anterior Horn Cells",
+    "question": "A patient presents with muscle wasting, reduced tone, and weakness in the left hand. Fine motor movements like dough kneading are impaired. Which of the following structure is most likely affected?",
+    "options": {
+      "A": "Right anterior horn cells in spinal cord",
+      "B": "Pyramidal lesion",
+      "C": "Internal Capsule",
+      "D": "Left Corticospinal tract in the cervical cord"
+    },
+    "correct": "A",
+    "explanation": "Muscle wasting, reduced tone, and weakness are classic lower motor neuron (LMN) signs pointing to anterior horn cell involvement. The critical discriminator in this question is LMN vs UMN: among the four options, only A (Right anterior horn cells) represents an LMN structure. Options B (Pyramidal lesion), C (Internal Capsule), and D (Left Corticospinal tract) are all UMN structures that produce spasticity, hyperreflexia, and Babinski sign — not wasting or hypotonia. Since the question features are unambiguously LMN, A is the only anatomically consistent answer regardless of the apparent laterality.",
+    "pearl": "Wasting + hypotonia + weakness = LMN = anterior horn cell disease. In an option list where only one structure is LMN, that is the answer.",
+    "why_wrong": {
+      "B": "Pyramidal lesion causes UMN features (spasticity, hyperreflexia, positive Babinski) — not wasting or hypotonia.",
+      "C": "Internal capsule lesion causes contralateral UMN hemiplegia — not LMN features like wasting.",
+      "D": "Left corticospinal tract in cervical cord would cause left-sided UMN signs (spastic paresis) — not lower motor neuron features."
+    },
+    "subjects_contribution": {
+      "Anatomy": 65,
+      "Physiology": 25,
+      "Medicine": 10
+    },
+    "recall_anchor": "Anatomy",
+    "reasoning_anchor": "Physiology",
+    "verdict": "recall_trap",
+    "verdict_explanation": "Anatomy texts locate the anterior horn cells; Physiology explains the UMN-LMN distinction and why anterior horn cell lesions produce wasting and hypotonia. The question tests whether a student recognizes LMN features — all other options are UMN structures.",
+    "reference": "BD Chaurasia's Human Anatomy — Neuroanatomy, Spinal Cord; Ganong's Review of Medical Physiology — Motor Systems",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["neuroanatomy", "lmn-umn", "anterior-horn", "high-yield"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q008",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 8,
+    "subject": "Anatomy",
+    "topic": "Histology",
+    "subtopic": "Epithelium Types",
+    "question": "Identify the structure where the shown epithelium is located.",
+    "options": {
+      "A": "Esophagus",
+      "B": "Ureter",
+      "C": "Fallopian tube",
+      "D": "Trachea"
+    },
+    "correct": "B",
+    "explanation": "The image shows transitional epithelium (urothelium), characterized by dome-shaped (umbrella) surface cells that flatten when the structure is distended and round up when relaxed. Transitional epithelium lines the entire urinary tract — renal pelvis, ureters, urinary bladder, and proximal urethra. The esophagus is lined by stratified squamous non-keratinized epithelium, the fallopian tube by simple columnar ciliated epithelium, and the trachea by pseudostratified columnar ciliated (respiratory) epithelium.",
+    "pearl": "Transitional epithelium (urothelium) = renal pelvis, ureter, bladder. Dome-shaped umbrella cells = pathognomonic.",
+    "why_wrong": {
+      "A": "Esophagus is lined by stratified squamous non-keratinized epithelium, not transitional.",
+      "C": "Fallopian tube is lined by simple columnar ciliated epithelium with peg (secretory) cells.",
+      "D": "Trachea is lined by pseudostratified ciliated columnar epithelium (respiratory epithelium) with goblet cells."
+    },
+    "subjects_contribution": {
+      "Anatomy": 90,
+      "Pathology": 10
+    },
+    "recall_anchor": "Anatomy",
+    "reasoning_anchor": "Anatomy",
+    "verdict": "true_subject",
+    "verdict_explanation": "Histological identification of epithelium types is pure anatomy/histology. Both anchors are Anatomy.",
+    "reference": "BD Chaurasia's Human Anatomy — Histology, Epithelial Tissues; Junqueira's Basic Histology",
+    "years_appeared": [2025],
+    "difficulty": "Easy",
+    "tags": ["histology", "epithelium", "high-yield", "transitional"],
+    "has_image": true,
+    "image_category": "histopathology",
+    "image_status": "pending",
+    "image_url": "",
+    "image_credit": "",
+    "image_alt": "Histological section showing transitional epithelium (urothelium) with characteristic dome-shaped umbrella cells at the surface, multiple cell layers visible, typical of ureter or bladder lining",
+    "answer_source": "official"
+  },
+  {
+    "id": "q009",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 9,
+    "subject": "Anatomy",
+    "topic": "Head and Neck",
+    "subtopic": "Digastric Muscle",
+    "question": "What is the nerve supply of the marked structure 'A'?",
+    "options": {
+      "A": "Nerve to mylohyoid and facial nerve",
+      "B": "Facial nerve and mandibular nerve",
+      "C": "Mandibular nerve and spinal accessory nerve",
+      "D": "Facial nerve and spinal accessory nerve"
+    },
+    "correct": "B",
+    "explanation": "The marked structure 'A' is the digastric muscle. It has two bellies with different nerve supplies reflecting their different embryological origins. The anterior belly is supplied by the nerve to mylohyoid — a branch of the inferior alveolar nerve, itself a branch of the mandibular division of CN V (V3). The posterior belly is supplied by the digastric branch of the facial nerve (CN VII). Together: facial nerve (CN VII) + mandibular nerve (CN V3) = option B.",
+    "pearl": "Digastric: anterior belly = nerve to mylohyoid (V3); posterior belly = facial nerve (VII). Different origins = different nerves.",
+    "why_wrong": {
+      "A": "Option A (nerve to mylohyoid + facial nerve) is essentially correct but imprecise — the question asks for the parent nerve (mandibular), so B is the preferred answer.",
+      "C": "Spinal accessory nerve (CN XI) supplies sternocleidomastoid and trapezius, not the digastric.",
+      "D": "Spinal accessory nerve does not supply any suprahyoid muscle."
+    },
+    "subjects_contribution": {
+      "Anatomy": 95,
+      "Physiology": 5
+    },
+    "recall_anchor": "Anatomy",
+    "reasoning_anchor": "Anatomy",
+    "verdict": "true_subject",
+    "verdict_explanation": "Digastric muscle nerve supply is direct anatomy recall from BD Chaurasia. Both anchors are Anatomy.",
+    "reference": "BD Chaurasia's Human Anatomy — Head and Neck, Suprahyoid Muscles and Digastric",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["head-neck", "suprahyoid", "nerve-supply", "digastric"],
+    "has_image": true,
+    "image_category": "anatomy_diagram",
+    "image_status": "pending",
+    "image_url": "",
+    "image_credit": "",
+    "image_alt": "Lateral view of neck showing digastric muscle with anterior and posterior bellies and intermediate tendon, with structure 'A' indicating the entire muscle or one of its bellies in relation to submandibular region",
+    "answer_source": "official"
+  },
+  {
+    "id": "q010",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 10,
+    "subject": "Anatomy",
+    "topic": "Head and Neck",
+    "subtopic": "Submandibular Region",
+    "question": "During resection of submandibular gland, there is accidental injury to a structure running superior to the posterior belly of digastric muscle. Which of the following structure is likely to be injured?",
+    "options": {
+      "A": "Lingual nerve",
+      "B": "Marginal Mandibular Nerve",
+      "C": "Trigeminal nerve",
+      "D": "Hypoglossal nerve"
+    },
+    "correct": "B",
+    "explanation": "During submandibular gland resection, the marginal mandibular branch of the facial nerve (CN VII) is the most vulnerable structure. This branch runs along the lower border of the mandible, often dipping below the inferior border at the anterior facial vessels — placing it at risk during submandibular dissection. The marginal mandibular nerve courses superior to the posterior belly of digastric in this region. Injury causes drooping of the corner of the mouth (weakness of depressor anguli oris).",
+    "pearl": "Submandibular gland surgery danger = Marginal Mandibular Nerve (branch of VII). Injury = drooping corner of mouth.",
+    "why_wrong": {
+      "A": "Lingual nerve lies in the floor of the mouth, inferior/deep to the submandibular duct — at risk during floor-of-mouth dissection, not superior to posterior digastric.",
+      "C": "Trigeminal nerve trunk is too deep and proximal to be injured during submandibular gland resection.",
+      "D": "Hypoglossal nerve (CN XII) runs inferior to the posterior belly of digastric along hyoglossus — it is deep and inferior, not superior."
+    },
+    "subjects_contribution": {
+      "Anatomy": 80,
+      "Surgery": 20
+    },
+    "recall_anchor": "Anatomy",
+    "reasoning_anchor": "Anatomy",
+    "verdict": "true_subject",
+    "verdict_explanation": "Surgical anatomy of the submandibular region is anatomy knowledge from BD Chaurasia. Both anchors are Anatomy.",
+    "reference": "BD Chaurasia's Human Anatomy — Head and Neck, Submandibular Region and Facial Nerve",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["surgical-anatomy", "facial-nerve", "submandibular", "high-yield"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q011",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 11,
+    "subject": "Anatomy",
+    "topic": "Upper Limb",
+    "subtopic": "Shoulder Joint",
+    "question": "A 20-year-old boy got severe pain due to hyperextension of shoulder while training in the gym. The trainer expected a probable disruption of the structure marked 'A' in the image. Which site is affected?",
+    "options": {
+      "A": "Shaft of humerus",
+      "B": "Deltoid tubercle of humerus",
+      "C": "Infraglenoid tubercle of scapula",
+      "D": "Supraglenoid tubercle of scapula"
+    },
+    "correct": "C",
+    "explanation": "The infraglenoid tubercle of the scapula is the origin of the long head of the triceps brachii muscle. The structure marked 'A' in the image is the long head of triceps, which originates from the infraglenoid tubercle. During forceful shoulder hyperextension, the long head of triceps is maximally tensioned and can avulse at its origin from the infraglenoid tubercle. The supraglenoid tubercle is the origin of the long head of biceps brachii — injured in flexion/abduction mechanisms.",
+    "pearl": "Infraglenoid tubercle = origin of long head of TRICEPS. Supraglenoid tubercle = origin of long head of BICEPS.",
+    "why_wrong": {
+      "A": "Shaft of humerus is the site of radial nerve injury in the spiral groove — not a primary avulsion site in gym hyperextension.",
+      "B": "Deltoid tuberosity is the insertion of deltoid muscle — unrelated to triceps or biceps long head origins.",
+      "D": "Supraglenoid tubercle is the origin of long head of BICEPS — injured with forceful flexion/forward mechanisms, not hyperextension."
+    },
+    "subjects_contribution": {
+      "Anatomy": 90,
+      "Surgery": 10
+    },
+    "recall_anchor": "Anatomy",
+    "reasoning_anchor": "Anatomy",
+    "verdict": "true_subject",
+    "verdict_explanation": "Muscle origins at the shoulder is core anatomy from BD Chaurasia. Both anchors are Anatomy.",
+    "reference": "BD Chaurasia's Human Anatomy — Upper Limb, Shoulder Joint and Muscles of the Arm",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["shoulder", "muscle-origin", "upper-limb", "triceps"],
+    "has_image": true,
+    "image_category": "anatomy_diagram",
+    "image_status": "pending",
+    "image_url": "",
+    "image_credit": "",
+    "image_alt": "Posterior view of shoulder and scapula showing long head of triceps brachii with structure 'A' indicating the infraglenoid tubercle of scapula as the muscle's origin point",
+    "answer_source": "official"
+  },
+  {
+    "id": "q012",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 12,
+    "subject": "Anesthesia",
+    "topic": "Complications",
+    "subtopic": "Malignant Hyperthermia",
+    "question": "Patients administered sevoflurane and succinylcholine for abdominal surgery and develops post-operative muscle rigidity. What is the drug of choice here?",
+    "options": {
+      "A": "Dantrolene",
+      "B": "Diazepam",
+      "C": "Propranolol",
+      "D": "Paracetamol"
+    },
+    "correct": "A",
+    "explanation": "Muscle rigidity following succinylcholine and a volatile anesthetic (sevoflurane) is classic for Malignant Hyperthermia (MH). MH is a pharmacogenetic disorder triggered by volatile halogenated anesthetics and depolarizing neuromuscular blockers (succinylcholine). Mutant RYR1 receptors in sarcoplasmic reticulum cause uncontrolled calcium release, leading to sustained muscle contraction, hyperthermia, metabolic acidosis, and rhabdomyolysis. Dantrolene is the specific antidote — it blocks the RYR1 receptor, halting pathological calcium release.",
+    "pearl": "Malignant hyperthermia = succinylcholine + volatile anesthetic → RYR1-mediated uncontrolled Ca²⁺ release. Dantrolene = antidote.",
+    "why_wrong": {
+      "B": "Diazepam treats anxiety and seizures; it has no mechanism to block RYR1-mediated pathological calcium release.",
+      "C": "Propranolol may address tachycardia in MH but does not treat the underlying calcium dysregulation.",
+      "D": "Paracetamol is an antipyretic/analgesic with no role in the pathophysiology of malignant hyperthermia."
+    },
+    "subjects_contribution": {
+      "Anesthesia": 50,
+      "Pharmacology": 30,
+      "Physiology": 20
+    },
+    "recall_anchor": "Anesthesia",
+    "reasoning_anchor": "Physiology",
+    "verdict": "recall_trap",
+    "verdict_explanation": "Anesthesia texts state dantrolene is the MH antidote. Physiology explains why: uncontrolled RYR1-mediated Ca²⁺ release from sarcoplasmic reticulum, and dantrolene blocks this receptor. A student who memorized trigger+antidote passes; a student who understands excitation-contraction coupling can derive the answer from first principles.",
+    "reference": "Morgan & Mikhail's Clinical Anesthesiology — Malignant Hyperthermia; Ganong's Physiology — Muscle Physiology and E-C Coupling",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["high-yield", "malignant-hyperthermia", "anesthetic-emergency", "dantrolene"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q013",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 13,
+    "subject": "Anesthesia",
+    "topic": "Muscle Relaxants",
+    "subtopic": "Atracurium",
+    "question": "A patient was administered a muscle relaxant and subsequently developed erythema, facial flushing, and hypotension. Which drug is most likely responsible for these symptoms?",
+    "options": {
+      "A": "Cisatracurium",
+      "B": "Atracurium",
+      "C": "Rocuronium",
+      "D": "Vecuronium"
+    },
+    "correct": "B",
+    "explanation": "Erythema, facial flushing, and hypotension following a muscle relaxant are signs of histamine release from mast cells. Among non-depolarizing muscle relaxants, atracurium is the most notorious for causing histamine release — it directly liberates histamine in a dose-dependent manner. Cisatracurium is a stereoisomer of atracurium developed specifically to eliminate this histamine-releasing side effect while retaining the same Hofmann elimination kinetics. Rocuronium and vecuronium are steroidal agents that do not cause histamine release.",
+    "pearl": "Atracurium = histamine release (flushing, hypotension). Cisatracurium = no histamine. Both cleared via Hofmann elimination.",
+    "why_wrong": {
+      "A": "Cisatracurium was specifically developed to eliminate the histamine-releasing side effect of atracurium.",
+      "C": "Rocuronium (steroidal, benzylisoquinolinium-unrelated) does not cause histamine release; main side effect is tachycardia at high doses.",
+      "D": "Vecuronium (steroidal) has virtually no cardiovascular side effects and does not release histamine."
+    },
+    "subjects_contribution": {
+      "Anesthesia": 50,
+      "Pharmacology": 50
+    },
+    "recall_anchor": "Pharmacology",
+    "reasoning_anchor": "Pharmacology",
+    "verdict": "true_subject",
+    "verdict_explanation": "Histamine-releasing property of atracurium is pharmacological knowledge applicable to anesthesia practice. Both recall and reasoning anchors are Pharmacology.",
+    "reference": "Morgan & Mikhail's Clinical Anesthesiology — Neuromuscular Blocking Drugs; KD Tripathi Pharmacology — Muscle Relaxants",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["muscle-relaxants", "histamine-release", "atracurium", "anesthesia-pharmacology"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q014",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 14,
+    "subject": "Biochemistry",
+    "topic": "Metabolism",
+    "subtopic": "Mucopolysaccharidoses",
+    "question": "In Hurler syndrome, which glycosaminoglycans accumulate and cause organ enlargement?",
+    "options": {
+      "A": "Keratan sulfate and dermatan sulfate",
+      "B": "Keratan sulfate and heparan sulfate",
+      "C": "Heparan sulfate and dermatan sulfate",
+      "D": "Keratan sulfate and hyaluronic acid"
+    },
+    "correct": "C",
+    "explanation": "Hurler syndrome (MPS Type I-H) is caused by deficiency of α-L-iduronidase, a lysosomal enzyme that cleaves iduronic acid residues. Without it, heparan sulfate and dermatan sulfate accumulate in lysosomes causing progressive organomegaly, coarse facial features, corneal clouding, mental retardation, and cardiac involvement. Keratan sulfate is the substrate accumulated in MPS IVA (Morquio A — N-acetylgalactosamine-6-sulfatase deficiency). Hyaluronic acid is not significantly accumulated in any classical MPS.",
+    "pearl": "Hurler syndrome (MPS I) = α-L-iduronidase deficiency → heparan sulfate + dermatan sulfate accumulation.",
+    "why_wrong": {
+      "A": "Keratan sulfate + dermatan sulfate does not correspond to α-L-iduronidase deficiency; keratan sulfate is not a substrate for this enzyme.",
+      "B": "Keratan sulfate + heparan sulfate is not the Hurler pattern; keratan sulfate accumulates in Morquio syndrome (MPS IV).",
+      "D": "Keratan sulfate + hyaluronic acid is not a recognized MPS pattern; hyaluronic acid is not a substrate for α-L-iduronidase."
+    },
+    "subjects_contribution": {
+      "Biochemistry": 85,
+      "Pathology": 15
+    },
+    "recall_anchor": "Biochemistry",
+    "reasoning_anchor": "Biochemistry",
+    "verdict": "true_subject",
+    "verdict_explanation": "GAG substrate specificity for MPS enzyme deficiencies is pure Biochemistry requiring knowledge of enzyme-substrate relationships. Both anchors are Biochemistry.",
+    "reference": "Harper's Illustrated Biochemistry — Glycosaminoglycans and Mucopolysaccharidoses",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["mps", "hurler-syndrome", "lysosomal-storage", "glycosaminoglycans"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q015",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 15,
+    "subject": "Biochemistry",
+    "topic": "Vitamins",
+    "subtopic": "Vitamin C Deficiency",
+    "question": "A child presents with gum bleeding, perifollicular hemorrhages, petechiae, and recurrent fractures. Which enzyme deficiency is most likely?",
+    "options": {
+      "A": "Lysyl oxidase",
+      "B": "Prolyl hydroxylase",
+      "C": "Tyrosinase",
+      "D": "Alkaline phosphatase"
+    },
+    "correct": "B",
+    "explanation": "Gum bleeding, perifollicular hemorrhages, petechiae, and bone fragility is classic scurvy (Vitamin C deficiency). Vitamin C (ascorbate) is an essential cofactor for prolyl hydroxylase and lysyl hydroxylase, enzymes that hydroxylate proline and lysine residues in procollagen. Without hydroxylation, collagen triple helix cannot form or stabilize, leading to defective connective tissue throughout the body. Prolyl hydroxylase is the primary vitamin C-dependent enzyme tested in PG exams. Lysyl oxidase is a separate copper-dependent cross-linking enzyme — its deficiency is Menkes disease.",
+    "pearl": "Scurvy = Vitamin C deficiency → prolyl hydroxylase failure → defective collagen → perifollicular hemorrhage, gum bleeding, bone fragility.",
+    "why_wrong": {
+      "A": "Lysyl oxidase is copper-dependent (not Vitamin C-dependent); its deficiency causes Menkes disease, not scurvy.",
+      "C": "Tyrosinase is involved in melanin synthesis; its deficiency causes oculocutaneous albinism — no bleeding or fractures.",
+      "D": "Alkaline phosphatase deficiency causes hypophosphatasia (defective bone mineralization, premature tooth loss) — not perifollicular hemorrhages."
+    },
+    "subjects_contribution": {
+      "Biochemistry": 80,
+      "Medicine": 20
+    },
+    "recall_anchor": "Biochemistry",
+    "reasoning_anchor": "Biochemistry",
+    "verdict": "true_subject",
+    "verdict_explanation": "Scurvy → prolyl hydroxylase deficiency → defective collagen is a Biochemistry mechanism question. Both anchors are Biochemistry.",
+    "reference": "Harper's Illustrated Biochemistry — Collagen Synthesis and Vitamin C; Vasudevan Biochemistry",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["scurvy", "collagen-synthesis", "vitamin-c", "high-yield"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q016",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 16,
+    "subject": "Biochemistry",
+    "topic": "Metabolism",
+    "subtopic": "Fasting Metabolism",
+    "question": "A man survives 5 days without food. What is the brain's primary energy source during this prolonged fasting period?",
+    "options": {
+      "A": "Gluconeogenesis",
+      "B": "Glycogenolysis",
+      "C": "Ketosis",
+      "D": "Lipolysis"
+    },
+    "correct": "C",
+    "explanation": "After 5 days of starvation, hepatic glycogen stores are depleted within 24 hours. While gluconeogenesis provides some glucose, the brain adapts to use ketone bodies (acetoacetate and β-hydroxybutyrate) as its primary fuel during prolonged fasting. Ketone bodies are produced by the liver from fatty acid β-oxidation. By day 3–4, ketones can supply 60–70% of the brain's energy, dramatically reducing the demand for glucose and thus sparing protein (gluconeogenic substrate). The answer 'ketosis' refers to this metabolic state of ketone body utilization.",
+    "pearl": "Prolonged fasting (>3 days): brain switches to KETONE BODIES as primary fuel. Glycogen gone within 24 hours.",
+    "why_wrong": {
+      "A": "Gluconeogenesis provides glucose but cannot alone meet brain demands at day 5; ketones become primary.",
+      "B": "Glycogenolysis is exhausted within 24 hours of fasting — irrelevant by day 5.",
+      "D": "Lipolysis provides fatty acids and glycerol; fatty acids cannot cross the blood-brain barrier — their ketone body products can."
+    },
+    "subjects_contribution": {
+      "Biochemistry": 65,
+      "Physiology": 35
+    },
+    "recall_anchor": "Biochemistry",
+    "reasoning_anchor": "Physiology",
+    "verdict": "recall_trap",
+    "verdict_explanation": "Biochemistry texts state ketone bodies as the brain fuel in starvation. Physiology explains the metabolic logic: why the brain adapts, the timeline of glycogen depletion, and the metabolic switch to ketones. A student who understands Physiology of fuel metabolism can derive this without memorizing it.",
+    "reference": "Harper's Illustrated Biochemistry — Starvation Metabolism and Ketone Bodies; Ganong's Physiology — Fuel Metabolism in Starvation",
+    "years_appeared": [2025],
+    "difficulty": "Easy",
+    "tags": ["fasting-metabolism", "ketone-bodies", "high-yield", "frequently-repeated"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q017",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 17,
+    "subject": "Biochemistry",
+    "topic": "Metabolism",
+    "subtopic": "Phenylalanine Metabolism",
+    "question": "A patient has high phenylalanine levels despite normal phenylalanine hydroxylase. Which cofactor deficiency is most likely responsible?",
+    "options": {
+      "A": "Tetrahydrofolate",
+      "B": "Tetrahydrobiopterin (BH4)",
+      "C": "Thiamine",
+      "D": "Pyridoxine"
+    },
+    "correct": "B",
+    "explanation": "Phenylalanine hydroxylase (PAH) requires tetrahydrobiopterin (BH4) as an essential cofactor to convert phenylalanine to tyrosine. If PAH is normal but phenylalanine is elevated, BH4 deficiency (atypical/malignant PKU) is the cause. BH4 is also required by tyrosine hydroxylase and tryptophan hydroxylase, so its deficiency additionally impairs neurotransmitter synthesis (dopamine, serotonin), causing neurological deterioration worse than classic PKU — hence 'malignant PKU'.",
+    "pearl": "High Phe + normal PAH = BH4 deficiency (atypical/malignant PKU). BH4 also needed for dopamine and serotonin synthesis.",
+    "why_wrong": {
+      "A": "Tetrahydrofolate is involved in one-carbon metabolism and nucleotide synthesis — not the phenylalanine hydroxylation pathway.",
+      "C": "Thiamine (B1) is a cofactor for decarboxylases (PDH, α-KGDH) — not phenylalanine metabolism.",
+      "D": "Pyridoxine (B6) cofactor for transamination reactions but is NOT the essential cofactor for phenylalanine hydroxylase; BH4 is."
+    },
+    "subjects_contribution": {
+      "Biochemistry": 90,
+      "Medicine": 10
+    },
+    "recall_anchor": "Biochemistry",
+    "reasoning_anchor": "Biochemistry",
+    "verdict": "true_subject",
+    "verdict_explanation": "BH4 as cofactor for phenylalanine hydroxylase is pure biochemistry. Both anchors are Biochemistry.",
+    "reference": "Harper's Illustrated Biochemistry — Amino Acid Metabolism, Phenylalanine and Tyrosine",
+    "years_appeared": [2025],
+    "difficulty": "Hard",
+    "tags": ["pku", "biopterin", "bh4", "amino-acid-metabolism"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q018",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 18,
+    "subject": "Biochemistry",
+    "topic": "Vitamins",
+    "subtopic": "Vitamin B12 Deficiency",
+    "question": "A patient with vitamin B12 deficiency presents with anemia, positive Romberg sign, and elevated homocysteine. Which amino acid is most likely deficient?",
+    "options": {
+      "A": "Cysteine",
+      "B": "Methionine",
+      "C": "Tyrosine",
+      "D": "Glutamate"
+    },
+    "correct": "B",
+    "explanation": "Vitamin B12 is an essential cofactor for methionine synthase, which converts homocysteine to methionine using methyltetrahydrofolate as methyl donor. In B12 deficiency, this reaction is blocked — homocysteine accumulates and methionine is deficient. Methionine is also the precursor of SAM (S-adenosylmethionine), the universal methyl donor. Impaired SAM synthesis disrupts myelin maintenance, explaining the subacute combined degeneration of the cord (positive Romberg sign). Elevated homocysteine is the direct biochemical clue pointing to this pathway.",
+    "pearl": "B12 deficiency → homocysteine ↑ → methionine ↓ → SAM ↓ → defective myelin → subacute combined degeneration.",
+    "why_wrong": {
+      "A": "Cysteine is synthesized from methionine (transsulfuration pathway) and may be secondarily reduced, but methionine is the directly deficient amino acid.",
+      "C": "Tyrosine deficiency is unrelated to B12 metabolism; tyrosine is synthesized from phenylalanine.",
+      "D": "Glutamate is widely synthesized via transamination from alpha-ketoglutarate and is not primarily affected by B12 deficiency."
+    },
+    "subjects_contribution": {
+      "Biochemistry": 75,
+      "Medicine": 25
+    },
+    "recall_anchor": "Biochemistry",
+    "reasoning_anchor": "Biochemistry",
+    "verdict": "true_subject",
+    "verdict_explanation": "The B12-methionine-homocysteine cycle is a Biochemistry concept. Both anchors are Biochemistry.",
+    "reference": "Harper's Illustrated Biochemistry — Vitamin B12 and Methionine Metabolism",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["vitamin-b12", "methionine", "one-carbon-metabolism", "high-yield"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q019",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 19,
+    "subject": "Biochemistry",
+    "topic": "Vitamins",
+    "subtopic": "Thiamine Deficiency",
+    "question": "A patient on long-term hydrochlorothiazide develops neuropathy, heart failure, and symmetrical paresthesia. Which nutrient deficiency is most likely responsible?",
+    "options": {
+      "A": "Selenium",
+      "B": "Thiamine",
+      "C": "Vitamin B12",
+      "D": "Zinc"
+    },
+    "correct": "B",
+    "explanation": "Peripheral neuropathy + high-output heart failure + symmetrical paresthesia is classic beriberi (Vitamin B1/thiamine deficiency). Wet beriberi = high-output cardiac failure; dry beriberi = peripheral neuropathy. Long-term thiazide diuretics (hydrochlorothiazide) can deplete thiamine by increasing urinary excretion. Thiamine is an essential cofactor for pyruvate dehydrogenase, α-ketoglutarate dehydrogenase, and transketolase — critical for energy metabolism in neural and cardiac tissue.",
+    "pearl": "Beriberi (B1 deficiency) = wet (heart failure) + dry (neuropathy). Thiazides deplete thiamine via increased urinary loss.",
+    "why_wrong": {
+      "A": "Selenium deficiency causes Keshan disease (dilated cardiomyopathy) and Kashin-Beck disease — not the classic beriberi picture with peripheral neuropathy.",
+      "C": "Vitamin B12 deficiency causes subacute combined degeneration (posterior + lateral columns) and megaloblastic anemia — not high-output cardiac failure.",
+      "D": "Zinc deficiency causes hypogonadism, poor wound healing, anosmia, and immune deficiency — not neuropathy and heart failure."
+    },
+    "subjects_contribution": {
+      "Biochemistry": 60,
+      "Medicine": 40
+    },
+    "recall_anchor": "Medicine",
+    "reasoning_anchor": "Biochemistry",
+    "verdict": "recall_trap",
+    "verdict_explanation": "Harrison's (Medicine) directly describes the beriberi picture and links thiazides as a precipitant. Biochemistry explains WHY: thiamine is needed for PDH and α-KGDH; without it, neurons and cardiomyocytes cannot generate adequate ATP.",
+    "reference": "Harper's Illustrated Biochemistry — Thiamine (B1); Harrison's Principles of Internal Medicine — Thiamine Deficiency and Beriberi",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["beriberi", "thiamine", "vitamin-b1", "diuretics"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q020",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 20,
+    "subject": "Biochemistry",
+    "topic": "Molecular Biology",
+    "subtopic": "Mutations",
+    "question": "A frameshift mutation from nucleotide insertion at position 4 of a 900-base mRNA is observed. What is the likely outcome?",
+    "options": {
+      "A": "No change in the final protein",
+      "B": "Partial protein production",
+      "C": "Complete change in protein production",
+      "D": "No change due to RNA editing"
+    },
+    "correct": "C",
+    "explanation": "A frameshift insertion at position 4 of a 900-base mRNA disrupts the reading frame from essentially the very start of translation — codon 2 is already mis-read. Every subsequent codon for the remaining ~896 bases is shifted, producing a completely garbled, non-functional protein sequence. A near-start frameshift is the most devastating possible location for such a mutation. If the insertion were near the 3' end, most of the protein would still be correct; here, virtually nothing is.",
+    "pearl": "Frameshift at position 4 of 900 = entire protein disrupted from codon 2 onward = complete non-functional protein.",
+    "why_wrong": {
+      "A": "No change is only possible with silent (synonymous) point mutations in the same reading frame — impossible with a frameshift insertion.",
+      "B": "Partial protein production requires the frameshift to be near the 3' end — not the case here at position 4.",
+      "D": "RNA editing is a rare, specific post-transcriptional mechanism that cannot compensate for frameshift insertions."
+    },
+    "subjects_contribution": {
+      "Biochemistry": 90,
+      "Pathology": 10
+    },
+    "recall_anchor": "Biochemistry",
+    "reasoning_anchor": "Biochemistry",
+    "verdict": "true_subject",
+    "verdict_explanation": "Frameshift mutation consequences are pure molecular biology within Biochemistry. Both anchors are Biochemistry.",
+    "reference": "Harper's Illustrated Biochemistry — Molecular Biology, Gene Mutations and Protein Synthesis",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["frameshift-mutation", "molecular-biology", "translation"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q021",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 21,
+    "subject": "Biochemistry",
+    "topic": "Molecular Biology",
+    "subtopic": "DNA Repair",
+    "question": "A patient develops skin cancer and worsening hyperpigmentation following sun exposure. Which DNA repair pathway is most likely impaired?",
+    "options": {
+      "A": "Nucleotide excision repair",
+      "B": "Base excision repair",
+      "C": "Non-homologous end joining (NHEJ)",
+      "D": "Mismatch repair"
+    },
+    "correct": "A",
+    "explanation": "Skin cancer with photosensitivity and hyperpigmentation following UV exposure is the classic presentation of Xeroderma Pigmentosum (XP). XP is caused by defects in nucleotide excision repair (NER) — the pathway that removes bulky, helix-distorting DNA lesions including UV-induced cyclobutane pyrimidine dimers and 6-4 photoproducts. Without functional NER, UV damage accumulates leading to mutagenesis, multiple skin cancers, and hyperpigmentation.",
+    "pearl": "Xeroderma pigmentosum = NER defect → UV pyrimidine dimers accumulate → multiple skin cancers + photosensitivity.",
+    "why_wrong": {
+      "B": "Base excision repair (BER) removes small, non-helix-distorting lesions (oxidized/deaminated bases) — not the bulky UV-induced pyrimidine dimers.",
+      "C": "NHEJ repairs double-strand breaks from ionizing radiation or V(D)J recombination — not UV photodamage.",
+      "D": "Mismatch repair (MMR) corrects base-base mismatches during DNA replication; its defect causes Lynch syndrome/HNPCC, not photosensitivity."
+    },
+    "subjects_contribution": {
+      "Biochemistry": 80,
+      "Pathology": 20
+    },
+    "recall_anchor": "Biochemistry",
+    "reasoning_anchor": "Biochemistry",
+    "verdict": "true_subject",
+    "verdict_explanation": "XP and NER pathway is a Biochemistry/molecular biology concept. Both anchors are Biochemistry.",
+    "reference": "Harper's Illustrated Biochemistry — DNA Repair Pathways; Robbins Pathology — Xeroderma Pigmentosum",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["xeroderma-pigmentosum", "dna-repair", "ner", "high-yield"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q022",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 22,
+    "subject": "Biochemistry",
+    "topic": "Lipid Disorders",
+    "subtopic": "Tangier Disease",
+    "question": "A patient with orange-colored tonsils has a triglyceride level of 140 mg/dL and very low HDL cholesterol (5 mg/dL). What is the most probable diagnosis?",
+    "options": {
+      "A": "Familial hypercholesterolemia",
+      "B": "Tangier disease",
+      "C": "Type I hyperlipoproteinemia",
+      "D": "Abetalipoproteinemia"
+    },
+    "correct": "B",
+    "explanation": "Orange-colored tonsils are pathognomonic for Tangier disease, a rare autosomal recessive disorder caused by mutations in ABCA1, a cholesterol efflux transporter. ABCA1 is required to transfer cholesterol and phospholipids to apoA-I for HDL assembly. Without functional ABCA1, HDL is virtually absent and cholesterol esters accumulate in reticuloendothelial tissues — tonsils, liver, spleen — giving them a distinctive orange-yellow color. TG levels are mildly elevated or normal.",
+    "pearl": "Orange tonsils + absent/very low HDL = Tangier disease (ABCA1 mutation). Pathognomonic sign — exam favorite.",
+    "why_wrong": {
+      "A": "Familial hypercholesterolemia presents with very high LDL, tendon xanthomas, premature atherosclerosis, and normal/elevated TG — not orange tonsils or very low HDL.",
+      "C": "Type I hyperlipoproteinemia (LPL deficiency) presents with massively elevated TG (>1000 mg/dL), eruptive xanthomas, and pancreatitis — TG here is only mildly elevated.",
+      "D": "Abetalipoproteinemia presents with absent chylomicrons/VLDL/LDL, fat malabsorption, acanthocytosis, and spinocerebellar degeneration — not orange tonsils."
+    },
+    "subjects_contribution": {
+      "Biochemistry": 70,
+      "Medicine": 30
+    },
+    "recall_anchor": "Biochemistry",
+    "reasoning_anchor": "Biochemistry",
+    "verdict": "true_subject",
+    "verdict_explanation": "Orange tonsils → Tangier disease → ABCA1 defect is Biochemistry/lipidology. Both anchors are Biochemistry.",
+    "reference": "Harper's Illustrated Biochemistry — Lipid Transport Disorders and HDL Metabolism",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["tangier-disease", "hdl", "abca1", "high-yield", "pathognomonic"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q023",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 23,
+    "subject": "Biochemistry",
+    "topic": "Lipid Disorders",
+    "subtopic": "Familial Hypercholesterolemia",
+    "question": "A 10-year-old patient has high total cholesterol, tendon xanthomas, and a family history of similar findings. Triglyceride levels are normal. What type of familial dyslipidemia is most likely?",
+    "options": {
+      "A": "Type I",
+      "B": "Type IIa",
+      "C": "Type IIb",
+      "D": "Type II"
+    },
+    "correct": "B",
+    "explanation": "High total cholesterol + tendon xanthomas + family history + normal triglycerides = Familial Hypercholesterolemia (FH) — Fredrickson Type IIa dyslipidemia. Type IIa is characterized by elevated LDL cholesterol with normal triglycerides, caused by LDL receptor mutations leading to defective LDL clearance from plasma. Tendon xanthomas (especially Achilles tendon) are characteristic and reflect LDL accumulation in tendons. Homozygous FH presents even in childhood with cardiovascular disease.",
+    "pearl": "Type IIa = ↑LDL + normal TG + tendon xanthomas = Familial Hypercholesterolemia. Type IIb = ↑LDL + ↑TG.",
+    "why_wrong": {
+      "A": "Type I (LPL or ApoC-II deficiency) = massively elevated TG (>1000 mg/dL), eruptive xanthomas, pancreatitis — not tendon xanthomas.",
+      "C": "Type IIb = elevated LDL AND elevated VLDL/TG — this patient has normal TG, ruling out IIb.",
+      "D": "Option D 'Type II' is non-specific; the precise Fredrickson subtype given isolated LDL elevation with normal TG is IIa."
+    },
+    "subjects_contribution": {
+      "Biochemistry": 80,
+      "Medicine": 20
+    },
+    "recall_anchor": "Biochemistry",
+    "reasoning_anchor": "Biochemistry",
+    "verdict": "true_subject",
+    "verdict_explanation": "Fredrickson classification of hyperlipidemias is Biochemistry. The clinical scenario maps directly to a Biochemistry diagnosis. Both anchors are Biochemistry.",
+    "reference": "Harper's Illustrated Biochemistry — Lipid Disorders and Hyperlipidemias; Fredrickson Classification",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["familial-hypercholesterolemia", "type-iia", "fredrickson", "lipid-disorders"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q024",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 24,
+    "subject": "Biochemistry",
+    "topic": "Molecular Biology",
+    "subtopic": "PCR Techniques",
+    "question": "To diagnose a syndromic illness like meningitis, which PCR technique is most appropriate?",
+    "options": {
+      "A": "Multiplex PCR",
+      "B": "Uniplex PCR",
+      "C": "Attributed PCR",
+      "D": "Nested PCR"
+    },
+    "correct": "A",
+    "explanation": "Meningitis can be caused by multiple different pathogens (Neisseria meningitidis, Streptococcus pneumoniae, Listeria, HSV, enteroviruses, Cryptococcus). Multiplex PCR uses multiple primer pairs simultaneously in a single reaction to detect several target sequences at once — ideal for syndromic testing where the causative pathogen is unknown. The BioFire FilmArray Meningitis/Encephalitis panel is a clinical example. This allows identification of multiple organisms from a single CSF sample in one test run.",
+    "pearl": "Syndromic illness (multiple possible pathogens, unknown cause) = Multiplex PCR. Single known target = Uniplex/real-time PCR.",
+    "why_wrong": {
+      "B": "Uniplex PCR uses one primer pair for one specific target — useful when the pathogen is already known, not for syndromic detection.",
+      "C": "'Attributed PCR' is not a recognized standard PCR technique; this is a distracter.",
+      "D": "Nested PCR uses two sequential PCR rounds for enhanced sensitivity for a single target — not designed for multi-pathogen syndromic detection."
+    },
+    "subjects_contribution": {
+      "Biochemistry": 60,
+      "Microbiology": 40
+    },
+    "recall_anchor": "Microbiology",
+    "reasoning_anchor": "Biochemistry",
+    "verdict": "recall_trap",
+    "verdict_explanation": "Microbiology texts describe multiplex PCR panels for syndromic infectious disease diagnosis. Biochemistry explains the molecular mechanism of how multiple primer pairs work simultaneously. A Microbiology student recalls this from diagnostic methods; a Biochemistry student derives it from PCR principles.",
+    "reference": "Harper's Illustrated Biochemistry — PCR Techniques; Anantharamakrishnan Microbiology — Molecular Diagnostic Methods",
+    "years_appeared": [2025],
+    "difficulty": "Easy",
+    "tags": ["pcr", "molecular-diagnostics", "syndromic-testing"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q025",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 25,
+    "subject": "Biochemistry",
+    "topic": "Electrolytes",
+    "subtopic": "Anion Gap",
+    "question": "A 45-year-old man is evaluated for electrolyte imbalance: Na⁺ = 130 mmol/L, Cl⁻ = 84 mmol/L, HCO₃⁻ = 16 mmol/L. What is his anion gap?",
+    "options": {
+      "A": "26",
+      "B": "30",
+      "C": "18",
+      "D": "22"
+    },
+    "correct": "B",
+    "explanation": "Anion gap = Na⁺ − (Cl⁻ + HCO₃⁻) = 130 − (84 + 16) = 130 − 100 = 30 mmol/L. This is a high anion gap (normal = 8–12 mEq/L), indicating presence of unmeasured anions consistent with high anion gap metabolic acidosis (MUDPILES: Methanol, Uraemia, DKA, Propylene glycol, Isoniazid/Infection, Lactic acidosis, Ethylene glycol, Salicylates). The formula uses sodium only — potassium is excluded in the standard calculation.",
+    "pearl": "Anion gap = Na⁺ − (Cl⁻ + HCO₃⁻). Normal = 8–12. Here: 130 − 100 = 30 → high AG metabolic acidosis.",
+    "why_wrong": {
+      "A": "26 would require Cl⁻ + HCO₃⁻ = 104, not 100 as given by the question values.",
+      "C": "18 would require Cl⁻ + HCO₃⁻ = 112 — this doesn't match the given values.",
+      "D": "22 would require Cl⁻ + HCO₃⁻ = 108 — again, the given values sum to 100, not 108."
+    },
+    "subjects_contribution": {
+      "Biochemistry": 55,
+      "Medicine": 45
+    },
+    "recall_anchor": "Medicine",
+    "reasoning_anchor": "Biochemistry",
+    "verdict": "recall_trap",
+    "verdict_explanation": "Medicine (Harrison's) uses anion gap extensively in acid-base assessment. Biochemistry provides the electrolyte principle and formula. This is a calculation question — anyone who knows the formula gets it right regardless of which subject taught it to them.",
+    "reference": "Harper's Illustrated Biochemistry — Acid-Base Balance; Harrison's Principles of Internal Medicine — Acid-Base Disorders",
+    "years_appeared": [2025],
+    "difficulty": "Easy",
+    "tags": ["anion-gap", "acid-base", "electrolytes", "calculation"],
+    "has_image": false,
+    "answer_source": "official"
+  }
+]

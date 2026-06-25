@@ -1,27 +1,74 @@
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-}
-
 @layer utilities {
   .text-balance {
     text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    --bg:             #0A0A0A;
+    --surface:        #111111;
+    --surface-raised: #161616;
+    --border:         #1E1E1E;
+    --text:           #F5F5F5;
+    --text-muted:     #A0A0A0;
+    --text-dim:       #555555;
+    --correct:        #22C55E;
+    --wrong:          #EF4444;
+    --pearl:          #EAB308;
+    --accent:         #3B82F6;
+    --trap:           #F59E0B;
+    --integrated:     #F97316;
+
+    --background: #0A0A0A;
+    --foreground: #F5F5F5;
+    --card: #111111;
+    --card-foreground: #F5F5F5;
+    --popover: #111111;
+    --popover-foreground: #F5F5F5;
+    --primary: #3B82F6;
+    --primary-foreground: #F5F5F5;
+    --secondary: #161616;
+    --secondary-foreground: #F5F5F5;
+    --muted: #161616;
+    --muted-foreground: #A0A0A0;
+    --accent-shadcn: #161616;
+    --accent-foreground: #F5F5F5;
+    --destructive: #EF4444;
+    --border-shadcn: #1E1E1E;
+    --input: #1E1E1E;
+    --ring: #3B82F6;
+    --radius: 0.5rem;
+  }
+
+  * {
+    @apply border-[#1E1E1E] outline-[#3B82F6]/50;
+  }
+
+  html {
+    @apply font-sans overflow-x-hidden;
+    background-color: #0A0A0A;
+  }
+
+  body {
+    @apply overflow-x-hidden;
+    background-color: #0A0A0A;
+    color: #F5F5F5;
+    font-family: Inter, -apple-system, sans-serif;
+    font-size: 15px;
+  }
+
+  /* Responsive typography — md: 17px, lg: 18px */
+  @media (min-width: 768px) {
+    body { font-size: 17px; }
+  }
+  @media (min-width: 1024px) {
+    body { font-size: 18px; }
   }
 }

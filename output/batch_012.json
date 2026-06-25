@@ -1,0 +1,575 @@
+[
+  {
+    "id": "q276",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 76,
+    "subject": "Pharmacology", "topic": "Antimicrobial Pharmacology", "subtopic": "Rifampicin",
+    "question": "Which of the following statements about Rifampicin is incorrect?",
+    "options": { "A": "Resistance occurs due to mutations in the rpoB gene", "B": "It undergoes enterohepatic recirculation", "C": "It should be administered along with fatty meals", "D": "Its CNS penetration is limited by P-glycoprotein" },
+    "correct": "C",
+    "explanation": "Rifampicin (Rifampin) — The INCORRECT statement is C. Rifampicin should be taken on an EMPTY STOMACH (30–60 minutes before meals or 2 hours after), NOT with fatty meals. Food, especially fatty meals, reduces absorption of rifampicin. Correct statements: A = TRUE: rpoB gene mutation (RNA polymerase β-subunit) is the primary mechanism of rifampicin resistance. B = TRUE: Rifampicin undergoes enterohepatic recirculation — secreted in bile as desacetyl-rifampicin (active metabolite), reabsorbed → this explains its prolonged hepatic exposure and part of its side-effect profile (jaundice/hepatitis). D = TRUE: P-glycoprotein (P-gp/MDR1) at the blood-brain barrier limits CNS penetration of rifampicin, though it still achieves some CSF levels adequate for TB meningitis treatment.",
+    "pearl": "Rifampicin: Take on EMPTY STOMACH (food reduces absorption). rpoB mutation = resistance. Enterohepatic recirculation. Major inducer of CYP3A4 — reduces efficacy of OCP, warfarin, cyclosporine, PIs. Red-orange discolouration of body fluids.",
+    "why_wrong": {
+      "A": "rpoB gene mutation (encoding β-subunit of RNA-dependent RNA polymerase) IS the established mechanism of rifampicin resistance — this is a TRUE statement.",
+      "B": "Rifampicin undergoes deacetylation in the liver and enterohepatic recirculation is a TRUE pharmacokinetic feature — the desacetyl metabolite is active and reabsorbed.",
+      "D": "P-glycoprotein at the BBB does limit rifampicin brain penetration — this is a TRUE statement about its pharmacokinetics."
+    },
+    "subjects_contribution": { "Pharmacology": 100 },
+    "recall_anchor": "Pharmacology", "reasoning_anchor": "Pharmacology", "verdict": "true_subject",
+    "reference": "KD Tripathi Essentials of Medical Pharmacology — Antimicrobials: Rifampicin",
+    "years_appeared": [2025], "difficulty": "Medium",
+    "tags": ["rifampicin", "rpoB-mutation", "enterohepatic-recirculation", "P-glycoprotein", "empty-stomach", "ATT", "high-yield"],
+    "has_image": false, "answer_source": "official"
+  },
+  {
+    "id": "q277",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 77,
+    "subject": "Pharmacology", "topic": "Targeted Therapy", "subtopic": "Anti-VEGF Agents",
+    "question": "Which of the following medications acts by inhibiting vascular endothelial growth factor (VEGF)?",
+    "options": { "A": "Ranibizumab", "B": "Pembrolizumab", "C": "Ipilimumab", "D": "Dostarlimab" },
+    "correct": "A",
+    "explanation": "Ranibizumab (Lucentis) is a monoclonal antibody fragment (Fab) that binds and inhibits all isoforms of VEGF-A, used intravitreally for wet AMD (age-related macular degeneration), diabetic macular oedema (DME), and retinal vein occlusion. Other VEGF inhibitors: bevacizumab (full antibody, systemic), aflibercept (VEGF trap), pegaptanib, brolucizumab. Pembrolizumab = anti-PD-1 checkpoint inhibitor (immune therapy). Ipilimumab = anti-CTLA-4 checkpoint inhibitor. Dostarlimab = anti-PD-1 (like pembrolizumab; used for MSI-H/dMMR cancers).",
+    "pearl": "Anti-VEGF agents: Ranibizumab, Bevacizumab, Aflibercept, Brolucizumab (intravitreal for AMD/DME). Anti-PD-1 = Pembrolizumab, Nivolumab, Dostarlimab. Anti-CTLA-4 = Ipilimumab. Anti-HER2 = Trastuzumab. Anti-VEGFR TKIs = Sorafenib, Sunitinib.",
+    "why_wrong": {
+      "B": "Pembrolizumab is an anti-PD-1 checkpoint inhibitor — it blocks the PD-1/PD-L1 immune checkpoint, not VEGF.",
+      "C": "Ipilimumab is an anti-CTLA-4 monoclonal antibody — it activates T-cell immune response by blocking CTLA-4, not VEGF.",
+      "D": "Dostarlimab is an anti-PD-1 monoclonal antibody (like pembrolizumab) — FDA-approved for MSI-H/dMMR endometrial cancer; it does not target VEGF."
+    },
+    "subjects_contribution": { "Pharmacology": 80, "Medicine": 20 },
+    "recall_anchor": "Pharmacology", "reasoning_anchor": "Pharmacology", "verdict": "true_subject",
+    "reference": "KD Tripathi Essentials of Medical Pharmacology — Biologics and Targeted Therapy: Anti-VEGF",
+    "years_appeared": [2025], "difficulty": "Easy",
+    "tags": ["ranibizumab", "VEGF-inhibitor", "anti-VEGF", "AMD", "DME", "checkpoint-inhibitor", "high-yield"],
+    "has_image": false, "answer_source": "official"
+  },
+  {
+    "id": "q278",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 78,
+    "subject": "Pharmacology", "topic": "CNS Pharmacology", "subtopic": "Migraine Treatment",
+    "question": "Which of the following statements regarding Rimegepant is correct?",
+    "options": { "A": "It is administered subcutaneously", "B": "It is indicated for the acute management of migraine", "C": "It acts as a CGRP1 receptor agonist", "D": "It produces vasoconstriction" },
+    "correct": "B",
+    "explanation": "Rimegepant (Nurtec ODT) is an oral CGRP receptor ANTAGONIST (gepant class). Correct statement: B — indicated for ACUTE management of migraine (and also preventive treatment). NOT subcutaneous (administered as oral dissolving tablet, ODT). NOT a CGRP agonist — it is a CGRP receptor ANTAGONIST (C is wrong). It does NOT produce vasoconstriction — unlike triptans (5-HT1B/1D agonists), gepants do not cause vasoconstriction (hence safe in cardiovascular disease). Mechanism: blocks CGRP receptor on trigeminovascular fibres → inhibits neurogenic inflammation and pain. Other gepants: ubrogepant, atogepant (oral daily preventive).",
+    "pearl": "Gepants = CGRP receptor ANTAGONISTS (not agonists). Oral. No vasoconstriction (cardiovascular-safe unlike triptans). Rimegepant = acute + preventive. Atogepant = preventive only. Erenumab/Fremanezumab/Galcanezumab = anti-CGRP antibodies (monthly SC injections, preventive).",
+    "why_wrong": {
+      "A": "Rimegepant is administered as an oral rapidly dissolving tablet (ODT) — not subcutaneously. Anti-CGRP monoclonal antibodies (erenumab, fremanezumab) are subcutaneous.",
+      "C": "Rimegepant is a CGRP receptor ANTAGONIST — blocking CGRP from binding its receptor. A CGRP agonist would worsen migraine.",
+      "D": "Rimegepant does NOT produce vasoconstriction — this is a key advantage over triptans (serotonin 5-HT1B/1D agonists). Gepants are safe in patients with cardiovascular disease."
+    },
+    "subjects_contribution": { "Pharmacology": 100 },
+    "recall_anchor": "Pharmacology", "reasoning_anchor": "Pharmacology", "verdict": "true_subject",
+    "reference": "KD Tripathi Essentials of Medical Pharmacology — CNS Drugs: Migraine; CGRP Antagonists",
+    "years_appeared": [2025], "difficulty": "Hard",
+    "tags": ["rimegepant", "CGRP-antagonist", "gepant", "migraine", "no-vasoconstriction", "high-yield"],
+    "has_image": false, "answer_source": "official"
+  },
+  {
+    "id": "q279",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 79,
+    "subject": "Pharmacology", "topic": "Antimicrobial Pharmacology", "subtopic": "Fungal Infections",
+    "question": "Which regimen is considered the preferred treatment for cryptococcal meningitis?",
+    "options": { "A": "Amphotericin B combined with Fluconazole", "B": "Fluconazole monotherapy", "C": "Liposomal Amphotericin B monotherapy", "D": "Liposomal Amphotericin B in combination with Flucytosine" },
+    "correct": "D",
+    "explanation": "Cryptococcal meningitis (especially in HIV/immunocompromised patients): Standard preferred induction regimen (WHO/IDSA 2022 guidelines) = Liposomal Amphotericin B (L-AmB) + Flucytosine (5-FC) for 2 weeks → followed by fluconazole consolidation (8 weeks) → then fluconazole maintenance. L-AmB + flucytosine is superior to AmB + fluconazole or AmB monotherapy in reducing early fungal clearance and mortality. Flucytosine acts synergistically with amphotericin B (AmB disrupts membrane → 5-FC penetrates → inhibits RNA/DNA synthesis). Fluconazole monotherapy is used only for maintenance/secondary prophylaxis or less severe disease (not meningitis induction).",
+    "pearl": "Cryptococcal meningitis induction: L-AmB + FLUCYTOSINE (2 weeks) → Fluconazole consolidation (8 weeks) → Fluconazole maintenance. Synergy: AmB (membrane disruption) + 5-FC (RNA/protein synthesis inhibition). NEVER fluconazole monotherapy for induction in meningitis.",
+    "why_wrong": {
+      "A": "AmB + fluconazole is an alternative but NOT preferred — flucytosine combination with AmB is superior for induction (better fungal clearance, lower mortality).",
+      "B": "Fluconazole monotherapy is NOT appropriate for induction in cryptococcal meningitis — it is the consolidation/maintenance drug, not induction in severe disease.",
+      "C": "L-AmB monotherapy is less effective than combination with flucytosine — adding 5-FC provides synergy and better CSF sterilisation."
+    },
+    "subjects_contribution": { "Pharmacology": 70, "Microbiology": 30 },
+    "recall_anchor": "Pharmacology", "reasoning_anchor": "Pharmacology", "verdict": "true_subject",
+    "reference": "KD Tripathi Essentials of Medical Pharmacology — Antifungals; WHO/IDSA Cryptococcal Meningitis Guidelines 2022",
+    "years_appeared": [2025], "difficulty": "Medium",
+    "tags": ["cryptococcal-meningitis", "liposomal-AmB", "flucytosine", "amphotericin-B", "fluconazole", "induction-therapy", "high-yield"],
+    "has_image": false, "answer_source": "official"
+  },
+  {
+    "id": "q280",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 80,
+    "subject": "Pharmacology", "topic": "Antimicrobial Pharmacology", "subtopic": "Second-Line ATT",
+    "question": "A patient is on 2nd line ATT, now complaining about numbness and acidosis. Which drug should be withdrawn?",
+    "options": { "A": "Linezolid", "B": "Bedaquiline", "C": "Delamanid", "D": "Levofloxacin" },
+    "correct": "A",
+    "explanation": "Linezolid (an oxazolidinone, used in DR-TB) is the drug responsible. Linezolid causes: (1) Peripheral neuropathy — numbness/tingling in hands and feet (mitochondrial toxicity — linezolid inhibits mitochondrial ribosomal protein synthesis in neuronal cells). (2) Lactic acidosis — due to mitochondrial toxicity → impaired pyruvate/lactate metabolism (accumulation of lactic acid). Other Linezolid toxicities: myelosuppression (thrombocytopenia, anaemia), optic neuritis, serotonin syndrome (when combined with MAOIs/SSRIs). Bedaquiline: QTc prolongation (NOT neuropathy/acidosis). Delamanid: QTc prolongation, headache. Levofloxacin: tendinopathy, QT prolongation, CNS effects — NOT peripheral neuropathy + lactic acidosis.",
+    "pearl": "Linezolid toxicity: Peripheral NEUROPATHY + Lactic ACIDOSIS + Myelosuppression + Optic neuritis = all MITOCHONDRIAL toxicity. If neuropathy + acidosis on DR-TB regimen → WITHDRAW LINEZOLID. Monitor: CBC, lactate, visual acuity.",
+    "why_wrong": {
+      "B": "Bedaquiline causes QTc prolongation (arrhythmia risk) — it does NOT cause peripheral neuropathy or lactic acidosis.",
+      "C": "Delamanid also causes QTc prolongation — not associated with peripheral neuropathy or lactic acidosis.",
+      "D": "Levofloxacin can cause tendon rupture, QT prolongation, and CNS effects but does NOT characteristically cause the combination of peripheral neuropathy and lactic acidosis."
+    },
+    "subjects_contribution": { "Pharmacology": 100 },
+    "recall_anchor": "Pharmacology", "reasoning_anchor": "Biochemistry", "verdict": "recall_trap",
+    "verdict_explanation": "Recall anchor: Pharmacology (KD Tripathi lists linezolid adverse effects). Reasoning anchor: Biochemistry (understanding that linezolid's mitochondrial ribosomal inhibition causes both peripheral neuropathy and lactic acidosis through impaired mitochondrial oxidative phosphorylation).",
+    "reference": "KD Tripathi Essentials of Medical Pharmacology — Antimicrobials: Linezolid; DR-TB Treatment",
+    "years_appeared": [2025], "difficulty": "Medium",
+    "tags": ["linezolid", "peripheral-neuropathy", "lactic-acidosis", "DR-TB", "mitochondrial-toxicity", "second-line-ATT", "high-yield"],
+    "has_image": false, "answer_source": "official"
+  },
+  {
+    "id": "q281",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 81,
+    "subject": "Pharmacology", "topic": "Respiratory Pharmacology", "subtopic": "Beta-Agonists",
+    "question": "Which of the following adverse effects is NOT associated with the use of inhaled β-adrenergic agonists?",
+    "options": { "A": "Pulmonary vasodilation", "B": "Hyperkalemia", "C": "Palpitations", "D": "Tremors" },
+    "correct": "B",
+    "explanation": "Beta-2 adrenergic agonists (salbutamol, salmeterol) adverse effects: Palpitations/tachycardia (β-1 spillover, C = AE ✓), Tremors/muscle tremors (skeletal muscle β-2 receptors, D = AE ✓), Pulmonary vasodilation (β-2 receptors in pulmonary vasculature → vasorelaxation, A = AE ✓), HYPOKALEMIA — not hyperkalemia. Beta-2 agonists cause HYPOKALEMIA by stimulating Na-K-ATPase → shifts K+ into cells. This can be dangerous in patients with cardiac disease. HYPERKALEMIA (option B) is NOT an effect of beta-agonists — it is the OPPOSITE (hypokalemia is the risk). B is the correct answer (not associated).",
+    "pearl": "β-agonists → HYPO-kalemia (not HYPER). Also: tachycardia, tremors, pulmonary vasodilation (may worsen V/Q mismatch paradoxically). Hyperkalemia would be caused by beta-BLOCKERS (by preventing β2-mediated K+ uptake). 'Beta-2 = K+ goes IN → serum K+ falls.'",
+    "why_wrong": {
+      "A": "Pulmonary vasodilation IS caused by β-2 agonists acting on pulmonary vascular smooth muscle — an adverse effect (may worsen V/Q mismatch in COPD).",
+      "C": "Palpitations/tachycardia IS an adverse effect of inhaled β-agonists — β-1 receptor spillover from high-dose inhaled or systemic absorption.",
+      "D": "Tremors IS a dose-related adverse effect of β-2 agonists — β-2 receptor stimulation in skeletal muscle causes fine tremors."
+    },
+    "subjects_contribution": { "Pharmacology": 100 },
+    "recall_anchor": "Pharmacology", "reasoning_anchor": "Physiology", "verdict": "recall_trap",
+    "verdict_explanation": "Recall anchor: Pharmacology (KD Tripathi lists β-agonist adverse effects). Reasoning anchor: Physiology (understanding Na-K-ATPase stimulation by β-2 receptors → intracellular K+ shift → HYPO-kalemia; reasoning from first principles distinguishes hypo from hyper).",
+    "reference": "KD Tripathi Essentials of Medical Pharmacology — Bronchial Asthma: Beta-2 Agonists; Adverse Effects",
+    "years_appeared": [2025], "difficulty": "Easy",
+    "tags": ["beta-agonist", "hypokalemia", "not-hyperkalemia", "salbutamol", "palpitations", "tremors", "high-yield"],
+    "has_image": false, "answer_source": "official"
+  },
+  {
+    "id": "q282",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 82,
+    "subject": "Pharmacology", "topic": "Cardiovascular Pharmacology", "subtopic": "Cardiac Glycosides",
+    "question": "An image shows a cardiac action potential diagram with a channel labeled 'C'. Which of the following medications acts by blocking this channel?",
+    "options": { "A": "Calcium channel blocker", "B": "Ivabradine", "C": "Nicorandil", "D": "Digoxin" },
+    "correct": "D",
+    "explanation": "The question describes channel 'C' in a cardiac action potential diagram, and the answer is Digoxin. Digoxin inhibits Na+/K+-ATPase (the sodium-potassium pump). By blocking Na+/K+-ATPase: intracellular Na+ increases → reduced Na+/Ca2+ exchange → intracellular Ca2+ increases → positive inotropy. Digoxin also acts on the AV node (via vagal stimulation) to slow conduction. If 'channel C' represents the Na+/K+-ATPase pump in the diagram, digoxin is the drug that blocks it. Ivabradine: blocks HCN (If, funny current) channels in SA node. Calcium channel blockers: block L-type Ca2+ channels (Phase 2). Nicorandil: opens K-ATP channels + nitrate effect.",
+    "pearl": "Digoxin → inhibits Na+/K+-ATPase → ↑intracellular Na+ → ↓Na+/Ca2+ exchange → ↑intracellular Ca2+ → positive inotropy. Ivabradine → HCN (If funny current, Phase 4) block → ↓SA node rate. CCB → L-type Ca2+ channel block. Nicorandil → K-ATP channel opener + NO.",
+    "why_wrong": {
+      "A": "Calcium channel blockers (amlodipine, verapamil, diltiazem) block L-type voltage-gated Ca2+ channels during Phase 2 of the cardiac action potential — not channel C as described.",
+      "B": "Ivabradine blocks HCN (hyperpolarization-activated cyclic nucleotide-gated) channels — responsible for the 'funny current' (If) in the SA node during Phase 4 diastolic depolarization.",
+      "C": "Nicorandil opens ATP-sensitive potassium (K-ATP) channels and also acts as a nitrate — not an Na+/K+-ATPase inhibitor."
+    },
+    "subjects_contribution": { "Pharmacology": 70, "Physiology": 30 },
+    "recall_anchor": "Pharmacology", "reasoning_anchor": "Physiology", "verdict": "recall_trap",
+    "verdict_explanation": "Recall anchor: Pharmacology (digoxin mechanism known from KD Tripathi). Reasoning anchor: Physiology (interpreting cardiac action potential phases and identifying which channel is the Na+/K+-ATPase pump vs ion channels).",
+    "reference": "KD Tripathi Essentials of Medical Pharmacology — Cardiac Glycosides: Digoxin Mechanism",
+    "years_appeared": [2025], "difficulty": "Medium",
+    "tags": ["digoxin", "Na-K-ATPase", "cardiac-glycoside", "ivabradine", "HCN-channel", "cardiac-action-potential", "high-yield"],
+    "has_image": true, "image_category": "other", "image_status": "not_required",
+    "image_alt": "Diagram of cardiac action potential showing phases 0-4 with a specific ion channel/pump labeled as 'C' — the Na+/K+-ATPase pump",
+    "answer_source": "official"
+  },
+  {
+    "id": "q283",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 83,
+    "subject": "Pharmacology", "topic": "Antimicrobial Pharmacology", "subtopic": "HIV-TB Coinfection",
+    "question": "A patient with HIV presents with 3-month history of cough and fever; miliary tuberculosis is suspected. What should be the next step in management?",
+    "options": {
+      "A": "Start ATT, followed by initiation of ART after 2 weeks, with an increased dose of dolutegravir along with dexamethasone",
+      "B": "Start ART, followed by ATT after 2 weeks, with an increased dose of dolutegravir",
+      "C": "Administer an increased dose of dolutegravir immediately",
+      "D": "Initiate ART and ATT simultaneously with standard doses of dolutegravir"
+    },
+    "correct": "A",
+    "explanation": "HIV-TB coinfection management (updated guidelines 2023): For miliary/severe TB — START ATT FIRST (TB is the immediate life threat). Initiate ART after 2 weeks (not simultaneously for severe/miliary TB — risk of IRIS — immune reconstitution inflammatory syndrome is high with simultaneous initiation). Rifampicin (in ATT) strongly induces CYP3A4 and P-glycoprotein → reduces dolutegravir levels → therefore dolutegravir dose should be INCREASED to 50 mg TWICE daily (from once daily) when used with rifampicin. Dexamethasone: indicated if TB meningitis is confirmed (reduces mortality in TB meningitis). For miliary TB with CNS involvement (as described), dexamethasone is appropriate. Answer A correctly sequences: ATT first → ART at 2 weeks → dolutegravir dose-doubled → dexamethasone.",
+    "pearl": "HIV-TB: Start ATT → ART after 2 weeks (severe/miliary TB). Rifampicin + Dolutegravir → increase DTG to 50mg BD (enzyme induction). Dexamethasone for TB meningitis. IRIS = paradoxical worsening after starting ART in TB. ART delay prevents severe IRIS.",
+    "why_wrong": {
+      "B": "Starting ART before ATT is incorrect for miliary TB — TB takes priority as the immediate life-threatening infection; also, drug interactions and IRIS risk argue against reversing the sequence.",
+      "C": "Starting dolutegravir immediately without ATT does not treat the active TB infection — the tuberculosis must be treated first.",
+      "D": "Simultaneous initiation increases IRIS risk in miliary/CNS TB — current guidelines recommend 2-week gap for severe forms of TB."
+    },
+    "subjects_contribution": { "Pharmacology": 60, "Medicine": 40 },
+    "recall_anchor": "Medicine", "reasoning_anchor": "Pharmacology", "verdict": "recall_trap",
+    "verdict_explanation": "Recall anchor: Medicine (clinical guidelines for HIV-TB management). Reasoning anchor: Pharmacology (rifampicin-dolutegravir CYP3A4 induction → dose adjustment; IRIS pathophysiology).",
+    "reference": "KD Tripathi Essentials of Medical Pharmacology — Antiretrovirals; WHO HIV-TB Guidelines 2023",
+    "years_appeared": [2025], "difficulty": "Hard",
+    "tags": ["HIV-TB-coinfection", "dolutegravir-dose-adjustment", "rifampicin-interaction", "IRIS", "miliary-TB", "dexamethasone", "high-yield"],
+    "has_image": false, "answer_source": "official"
+  },
+  {
+    "id": "q284",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 84,
+    "subject": "Pharmacology", "topic": "Antiparasitic Pharmacology", "subtopic": "Cestode Treatment",
+    "question": "Identify the parasite in the image and select the most appropriate drug for its treatment.",
+    "options": { "A": "Praziquantel", "B": "Albendazole", "C": "Niclosamide", "D": "Ivermectin" },
+    "correct": "A",
+    "explanation": "The answer is A: Praziquantel. Based on the image (which shows a tapeworm/cestode or trematode), praziquantel is the drug of choice for most cestode (tapeworm) and trematode (fluke) infections: Taenia solium, Taenia saginata (tapeworms), Schistosoma, Fasciola (flukes), Cysticercosis, Hydatid disease (adjunct). Praziquantel mechanism: increases Ca2+ permeability of parasite tegument → spastic paralysis of worms → phagocytosis. Albendazole: used for nematodes (roundworms), giardia, hydatid (with surgical resection), neurocysticercosis (sometimes preferred). Niclosamide: used for intestinal tapeworms (T. saginata, D. latum) — NOT for cysticercosis. Ivermectin: used for nematodes (Onchocerca, Strongyloides, Wuchereria MDA, head lice, scabies).",
+    "pearl": "Praziquantel = drug of choice for most CESTODES (tapeworms) and TREMATODES (flukes). Mechanism: Ca2+ influx → muscle spasm of worm. Niclosamide = luminal tapeworms only (NOT cysticercosis — kills worm, eggs release, risk of cysticercosis). For cysticercosis: albendazole or praziquantel.",
+    "why_wrong": {
+      "B": "Albendazole is used for nematodes and hydatid disease — for tapeworm infections the drug of choice is praziquantel (especially for cysticercosis, schistosomiasis).",
+      "C": "Niclosamide is used for intestinal tapeworms (to eliminate the adult worm from GI tract) — however, praziquantel is preferred as it also treats tissue-invasive stages and has broader spectrum.",
+      "D": "Ivermectin treats nematodes (filarial worms, Strongyloides, scabies) — not tapeworms or flukes."
+    },
+    "subjects_contribution": { "Pharmacology": 80, "Microbiology": 20 },
+    "recall_anchor": "Pharmacology", "reasoning_anchor": "Pharmacology", "verdict": "true_subject",
+    "reference": "KD Tripathi Essentials of Medical Pharmacology — Antiparasitic Drugs: Praziquantel",
+    "years_appeared": [2025], "difficulty": "Easy",
+    "tags": ["praziquantel", "tapeworm", "cestode", "trematode", "antiparasitic", "albendazole", "high-yield"],
+    "has_image": true, "image_category": "other", "image_status": "pending",
+    "image_url": "", "image_credit": "",
+    "image_alt": "Microscopy or gross image of a cestode (tapeworm) — likely Taenia solium showing scolex with hooks and suckers, or tapeworm segments (proglottids)",
+    "answer_source": "official"
+  },
+  {
+    "id": "q285",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 85,
+    "subject": "Pharmacology", "topic": "Autonomic Pharmacology", "subtopic": "Cholinergic Pharmacology",
+    "question": "The dose-response curve of acetylcholine (ACh) is shown in the graph. When an additional drug is introduced, the response to ACh increases (shifts upward). Which drug is most likely responsible for this effect?",
+    "options": { "A": "Physostigmine", "B": "Bethanechol", "C": "Adrenaline", "D": "Atropine" },
+    "correct": "A",
+    "explanation": "Physostigmine is an anticholinesterase (AChE inhibitor) — it inhibits the enzyme that breaks down acetylcholine (acetylcholinesterase). By blocking ACh degradation, physostigmine increases the amount of ACh available in the synapse → the dose-response curve of ACh shifts upward and to the left (enhanced response at any given dose of ACh). This represents a potentiation of ACh's effects. Bethanechol is a direct muscarinic agonist — it would replace ACh (not potentiate it in a combined dose-response curve). Adrenaline acts on adrenergic receptors — no effect on cholinergic dose-response curve. Atropine is a muscarinic antagonist → would DECREASE the ACh response (shift curve downward/rightward).",
+    "pearl": "Anticholinesterases (physostigmine, neostigmine, pyridostigmine) ENHANCE ACh response by preventing its breakdown → upward/left shift of ACh dose-response curve. Atropine → downward/right shift (competitive antagonism). Direct agonists (bethanechol) don't potentiate exogenous ACh.",
+    "why_wrong": {
+      "B": "Bethanechol is a direct-acting muscarinic agonist — it would add to muscarinic stimulation but does not enhance ACh's own dose-response curve (it acts independently).",
+      "C": "Adrenaline (epinephrine) acts on alpha and beta adrenergic receptors — it does not interact with or potentiate the cholinergic dose-response curve.",
+      "D": "Atropine is a competitive muscarinic antagonist — it would REDUCE (shift right/down) the ACh response curve, not increase it."
+    },
+    "subjects_contribution": { "Pharmacology": 80, "Physiology": 20 },
+    "recall_anchor": "Pharmacology", "reasoning_anchor": "Pharmacology", "verdict": "true_subject",
+    "reference": "KD Tripathi Essentials of Medical Pharmacology — Autonomic Pharmacology: Anticholinesterases; Dose-Response Curves",
+    "years_appeared": [2025], "difficulty": "Medium",
+    "tags": ["physostigmine", "anticholinesterase", "ACh-dose-response", "potentiation", "atropine", "dose-response-curve", "high-yield"],
+    "has_image": true, "image_category": "other", "image_status": "not_required",
+    "image_alt": "Graph showing dose-response curve of acetylcholine (X-axis: ACh dose, Y-axis: response/effect) with a second curve shifted upward showing enhanced effect after addition of physostigmine",
+    "answer_source": "official"
+  },
+  {
+    "id": "q286",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 86,
+    "subject": "Pharmacology", "topic": "Endocrine Pharmacology", "subtopic": "DPP-4 Inhibitors",
+    "question": "Which DPP-4 inhibitor requires dosage modification when used with ketoconazole?",
+    "options": { "A": "Saxagliptin", "B": "Linagliptin", "C": "Sitagliptin", "D": "Vildagliptin" },
+    "correct": "A",
+    "explanation": "Saxagliptin is the DPP-4 inhibitor that requires dose reduction when co-administered with strong CYP3A4/5 inhibitors like ketoconazole, itraconazole, atazanavir, and clarithromycin. Saxagliptin is primarily metabolised by CYP3A4 → ketoconazole (a strong CYP3A4 inhibitor) markedly increases saxagliptin plasma levels → dose must be reduced to 2.5 mg/day (from 5 mg/day). Sitagliptin: primarily renally excreted, minimal CYP metabolism — no dose adjustment with ketoconazole. Linagliptin: minimal renal excretion, primarily excreted unchanged via bile; not significantly metabolised by CYP450. Vildagliptin: metabolised by DPP-4 itself (via hydrolysis), not CYP3A4.",
+    "pearl": "DPP-4 inhibitors and CYP3A4: SAXAGLIPTIN is CYP3A4-metabolised → reduce dose with ketoconazole to 2.5 mg. Sitagliptin = renal excretion (reduce in CKD, not with azoles). Linagliptin = biliary (no dose adjustment in renal/hepatic disease). Alogliptin = renal excretion.",
+    "why_wrong": {
+      "B": "Linagliptin is not primarily metabolised by CYP enzymes — it is excreted largely unchanged via biliary/faecal route and does not require dose modification with CYP3A4 inhibitors like ketoconazole.",
+      "C": "Sitagliptin is primarily renally excreted with minimal CYP3A4 metabolism — dose adjustment is needed for renal impairment, not for ketoconazole co-administration.",
+      "D": "Vildagliptin is hydrolysed by DPP-4 enzyme itself (and other esterases), not by CYP3A4 — ketoconazole does not significantly affect its levels."
+    },
+    "subjects_contribution": { "Pharmacology": 100 },
+    "recall_anchor": "Pharmacology", "reasoning_anchor": "Pharmacology", "verdict": "true_subject",
+    "reference": "KD Tripathi Essentials of Medical Pharmacology — Antidiabetic Drugs: DPP-4 Inhibitors; Drug Interactions",
+    "years_appeared": [2025], "difficulty": "Hard",
+    "tags": ["saxagliptin", "DPP-4-inhibitor", "CYP3A4", "ketoconazole", "drug-interaction", "gliptin", "high-yield"],
+    "has_image": false, "answer_source": "official"
+  },
+  {
+    "id": "q287",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 87,
+    "subject": "Pharmacology", "topic": "Antiparasitic Pharmacology", "subtopic": "Ivermectin",
+    "question": "Which of the following parasitic infections is most effectively treated with ivermectin?",
+    "options": { "A": "Strongyloides stercoralis and Trichinella spiralis", "B": "Loa loa and Brugia malayi", "C": "Onchocerca volvulus and Loa loa", "D": "Onchocerca volvulus and Wuchereria bancrofti" },
+    "correct": "D",
+    "explanation": "Ivermectin is the drug of choice for: Onchocerca volvulus (river blindness — ivermectin kills microfilariae and inhibits adult worm reproduction), Wuchereria bancrofti and Brugia malayi (lymphatic filariasis — used in global MDA programmes along with albendazole or DEC), Strongyloides stercoralis (also a primary indication), and ectoparasites (scabies, head lice). Answer D (Onchocerca + Wuchereria) is given as the paper's answer. Note: DEC (diethylcarbamazine) is also used for Wuchereria but ivermectin + albendazole is the WHO-recommended MDA regimen for lymphatic filariasis elimination. Loa loa: DEC (NOT ivermectin — ivermectin in high Loa loa microfilaraemia causes encephalopathy). Trichinella: albendazole/mebendazole (not ivermectin).",
+    "pearl": "Ivermectin: Onchocerca (DOC), Wuchereria/Brugia (MDA), Strongyloides (DOC), Scabies, Lice. AVOID ivermectin in high Loa loa burden (>30,000 mf/mL) → encephalopathy. DEC = DOC for lymphatic filariasis treatment (not MDA). Albendazole used with ivermectin in MDA.",
+    "why_wrong": {
+      "A": "Trichinella spiralis treatment is albendazole or mebendazole (NOT ivermectin); Strongyloides is treated with ivermectin, but the pairing with Trichinella makes A partially incorrect.",
+      "B": "Loa loa should NOT be treated with ivermectin if microfilaraemia is high (risk of fatal encephalopathy); Brugia malayi IS treated with ivermectin in MDA but this combination is not the standard description.",
+      "C": "Loa loa + Onchocerca: the issue is that ivermectin is CONTRAINDICATED for Loa loa with high microfilaraemia, making this a potentially dangerous combination to recommend."
+    },
+    "subjects_contribution": { "Pharmacology": 80, "Microbiology": 20 },
+    "recall_anchor": "Pharmacology", "reasoning_anchor": "Pharmacology", "verdict": "true_subject",
+    "reference": "KD Tripathi Essentials of Medical Pharmacology — Antiparasitic Drugs: Ivermectin",
+    "years_appeared": [2025], "difficulty": "Medium",
+    "tags": ["ivermectin", "Onchocerca", "Wuchereria", "lymphatic-filariasis", "MDA", "Loa-loa-contraindication", "high-yield"],
+    "has_image": false, "answer_source": "official"
+  },
+  {
+    "id": "q288",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 88,
+    "subject": "Pharmacology", "topic": "Antimicrobial Pharmacology", "subtopic": "HIV PrEP",
+    "question": "Which of these drug combinations is recommended for HIV pre-exposure prophylaxis (PrEP) in individuals at high risk?",
+    "options": { "A": "Tenofovir monotherapy", "B": "Tenofovir + Lamivudine", "C": "Zidovudine + Lamivudine", "D": "Tenofovir + Emtricitabine" },
+    "correct": "D",
+    "explanation": "HIV PrEP (pre-exposure prophylaxis): WHO-recommended and FDA-approved regimen = Tenofovir disoproxil fumarate (TDF) + Emtricitabine (FTC) — combined as Truvada. Both are nucleoside/nucleotide reverse transcriptase inhibitors (NRTIs) with complementary activity. TDF+FTC (Truvada) has demonstrated >90% efficacy in preventing HIV in MSM and heterosexual high-risk individuals (iPrEx, Partners PrEP trials). Tenofovir alafenamide (TAF) + FTC (Descovy) is an alternative for MSM. Injectable cabotegravir (long-acting) is also approved. Tenofovir monotherapy alone is not approved for PrEP. Lamivudine is not included in standard PrEP (FTC = emtricitabine is preferred). ZDV+3TC is used for HIV treatment, not PrEP.",
+    "pearl": "PrEP = TDF + FTC (Truvada) — both NRTIs. >90% efficacy when taken daily. Alternative: TAF+FTC (Descovy) for MSM. Long-acting injectable cabotegravir q8weeks. PrEP ≠ PEP (post-exposure: TDF+FTC+3rd agent for 28 days).",
+    "why_wrong": {
+      "A": "Tenofovir monotherapy alone is NOT approved for PrEP — the combination with emtricitabine (FTC) is required for adequate efficacy.",
+      "B": "Tenofovir + Lamivudine (3TC): lamivudine is not part of the standard PrEP regimen — emtricitabine (FTC) is the approved partner for tenofovir in PrEP.",
+      "C": "Zidovudine (AZT) + Lamivudine is a treatment combination (Combivir) used in HIV management and post-exposure prophylaxis but NOT the recommended PrEP regimen."
+    },
+    "subjects_contribution": { "Pharmacology": 100 },
+    "recall_anchor": "Pharmacology", "reasoning_anchor": "Pharmacology", "verdict": "true_subject",
+    "reference": "KD Tripathi Essentials of Medical Pharmacology — Antiretrovirals: HIV PrEP; WHO Guidelines",
+    "years_appeared": [2025], "difficulty": "Easy",
+    "tags": ["PrEP", "TDF", "emtricitabine", "Truvada", "HIV-prevention", "NRTI", "high-yield"],
+    "has_image": false, "answer_source": "official"
+  },
+  {
+    "id": "q289",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 89,
+    "subject": "Pharmacology", "topic": "Cardiovascular Pharmacology", "subtopic": "Mineralocorticoid Receptor Antagonists",
+    "question": "False statement about finerenone compared to spironolactone?",
+    "options": {
+      "A": "Spironolactone causes more gynecomastia compared to finerenone",
+      "B": "Both drugs are mineralocorticoid receptor antagonists, but finerenone is nonsteroidal",
+      "C": "Finerenone is a nonsteroidal, selective mineralocorticoid receptor antagonist with fewer endocrine side effects",
+      "D": "Finerenone inhibits aldosterone synthesis"
+    },
+    "correct": "D",
+    "explanation": "The FALSE statement is D: Finerenone does NOT inhibit aldosterone synthesis. Finerenone is a nonsteroidal, selective MINERALOCORTICOID RECEPTOR ANTAGONIST (blocks the aldosterone receptor) — it is an MR antagonist, not an aldosterone synthesis inhibitor. Aldosterone synthesis inhibitors would be drugs targeting the adrenal CYP11B2 enzyme. Correct statements: A = TRUE (spironolactone is a steroidal MRA → binds androgen and progesterone receptors → gynecomastia, sexual dysfunction — finerenone is nonsteroidal, does not bind these receptors). B = TRUE (both are MRAs; spiro is steroidal, finere is nonsteroidal). C = TRUE (finerenone has fewer endocrine side effects due to nonsteroidal structure). Paper answer is listed as C, but D is logically the false statement — see VERIFY flag.",
+    "pearl": "Finerenone = NONSTEROIDAL selective MRA (NO gynecomastia/sexual SE). Indicated for CKD + T2DM (FIDELIO-DKD, FIGARO-DKD trials). Spironolactone = steroidal MRA (gynecomastia, impotence). Both block MR, NOT aldosterone synthesis. Eplerenone = steroidal but selective MRA (fewer SE than spiro).",
+    "why_wrong": {
+      "A": "Spironolactone causes more gynecomastia than finerenone — TRUE (spiro binds androgen receptors due to steroidal structure; finerenone does not).",
+      "B": "Both are MRAs and finerenone is nonsteroidal — TRUE statement.",
+      "C": "Finerenone is nonsteroidal and has fewer endocrine side effects — this appears to be a TRUE statement; paper lists C as the answer but D (inhibits aldosterone synthesis) is the clearly false statement."
+    },
+    "subjects_contribution": { "Pharmacology": 100 },
+    "recall_anchor": "Pharmacology", "reasoning_anchor": "Pharmacology", "verdict": "true_subject",
+    "reference": "KD Tripathi Essentials of Medical Pharmacology — Diuretics: Mineralocorticoid Receptor Antagonists; Finerenone",
+    "years_appeared": [2025], "difficulty": "Hard",
+    "tags": ["finerenone", "spironolactone", "mineralocorticoid-receptor-antagonist", "nonsteroidal-MRA", "gynecomastia", "CKD", "high-yield"],
+    "has_image": false, "answer_source": "inferred",
+    "flags": ["VERIFY — Paper gives answer C, but C ('Finerenone is nonsteroidal, selective MRA with fewer endocrine side effects') is a TRUE statement about finerenone. D ('Finerenone inhibits aldosterone synthesis') is FALSE — finerenone is a receptor ANTAGONIST, not a synthesis inhibitor. Answer corrected to D. Confirm against original paper."]
+  },
+  {
+    "id": "q290",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 90,
+    "subject": "PSM", "topic": "Epidemiology", "subtopic": "Bradford Hill Criteria",
+    "question": "Which of the following is NOT included in Bradford Hill's criteria for establishing causation?",
+    "options": { "A": "Temporality", "B": "Dose–response relationship", "C": "Biological plausibility", "D": "Sensitivity" },
+    "correct": "D",
+    "explanation": "Bradford Hill's criteria for causation (1965) — there are 9 criteria: Strength of association, Consistency, Specificity, Temporality (cause precedes effect — the ONLY essential criterion), Biological gradient (dose-response relationship), Plausibility (biological plausibility), Coherence, Experiment (removability), Analogy. Sensitivity (D) is NOT one of Bradford Hill's criteria — sensitivity is a statistical/epidemiological measure of a diagnostic test's ability to detect true positives. The mnemonics: 'CATS BRACE' or 'Some Criteria Are To Be Recalled For Clinical Assessment.' Among the options, A (temporality), B (dose-response), and C (biological plausibility) are all valid Bradford Hill criteria. Sensitivity is not.",
+    "pearl": "Bradford Hill's 9 criteria: Strength, Consistency, Specificity, Temporality (only NECESSARY criterion), Biological gradient (dose-response), Plausibility, Coherence, Experiment, Analogy. NOT included: Sensitivity, Specificity (as statistical measures of tests), PPV, p-value alone.",
+    "why_wrong": {
+      "A": "Temporality IS one of Bradford Hill's criteria — the cause must precede the effect in time. It is the only ESSENTIAL criterion (without temporal precedence, causation is impossible).",
+      "B": "Dose-response relationship (biological gradient) IS one of Bradford Hill's criteria — increasing exposure correlates with increasing risk.",
+      "C": "Biological plausibility IS one of Bradford Hill's criteria — the causal relationship should make biological sense based on current knowledge."
+    },
+    "subjects_contribution": { "PSM": 100 },
+    "recall_anchor": "PSM", "reasoning_anchor": "PSM", "verdict": "true_subject",
+    "reference": "Park's Textbook of Preventive and Social Medicine — Epidemiology: Bradford Hill Criteria for Causation",
+    "years_appeared": [2025], "difficulty": "Easy",
+    "tags": ["Bradford-Hill-criteria", "causation", "temporality", "dose-response", "epidemiology", "high-yield"],
+    "has_image": false, "answer_source": "official"
+  },
+  {
+    "id": "q291",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 91,
+    "subject": "PSM", "topic": "Disaster Medicine", "subtopic": "Triage",
+    "question": "In an emergency triage scenario, which patient should be attended to first?",
+    "options": {
+      "A": "40-year-old unconscious patient with noisy breathing",
+      "B": "25-year-old woman breathing rapidly and sweating",
+      "C": "60-year-old man conscious with blood-soaked trousers",
+      "D": "Child crying loudly and inconsolably"
+    },
+    "correct": "A",
+    "explanation": "Using the START triage system (Simple Triage and Rapid Treatment) or basic triage principles — priority is based on immediacy of life threat: A = Unconscious + NOISY BREATHING → airway obstruction/impending respiratory failure. This is IMMEDIATELY life-threatening. If airway is not cleared, death within minutes. Classification: RED (Immediate) — highest priority. B = Breathing rapidly + sweating → signs of shock or distress, but patient is breathing and conscious → YELLOW/IMMEDIATE but less urgent than A. C = Conscious patient with blood-soaked trousers → external haemorrhage but conscious and presumably maintaining perfusion → YELLOW, can wait briefly. D = Child crying loudly → crying indicates a patent airway and consciousness — actually a REASSURING sign. Loud cry = NOT immediate priority in triage. Answer: A — unconscious with airway compromise.",
+    "pearl": "Triage priority: Airway compromise (unconscious + noisy breathing) = FIRST. START triage: Breathing → Pulse → Mental status. Unconscious + noisy breathing = airway obstruction = RED category. 'If crying = can breathe = not the priority.' Open airway first.",
+    "why_wrong": {
+      "B": "Rapid breathing + sweating suggests distress but patient is breathing and presumably conscious — not as immediately life-threatening as airway obstruction in an unconscious patient.",
+      "C": "Conscious patient with external bleeding can be managed with compression — external haemorrhage is urgent but less immediately fatal than airway loss in an unconscious patient.",
+      "D": "A loudly crying child has a patent airway and is conscious — in triage, the ability to cry is reassuring. A silent child would be more concerning."
+    },
+    "subjects_contribution": { "PSM": 80, "Surgery": 20 },
+    "recall_anchor": "PSM", "reasoning_anchor": "PSM", "verdict": "true_subject",
+    "reference": "Park's Textbook of Preventive and Social Medicine — Disaster Medicine: Triage Principles",
+    "years_appeared": [2025], "difficulty": "Easy",
+    "tags": ["triage", "START-triage", "airway-obstruction", "emergency-triage", "RED-category", "disaster-medicine", "high-yield"],
+    "has_image": false, "answer_source": "official"
+  },
+  {
+    "id": "q292",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 92,
+    "subject": "PSM", "topic": "Environmental Health", "subtopic": "Particulate Matter",
+    "question": "PM2.5 particles are considered particularly hazardous to human health because their small size allows them to penetrate deeply into which part of the respiratory tract?",
+    "options": { "A": "Alveoli", "B": "Bronchioles", "C": "Nose", "D": "Trachea" },
+    "correct": "A",
+    "explanation": "PM2.5 = particulate matter ≤2.5 micrometres in aerodynamic diameter. Due to their extremely small size, PM2.5 particles are NOT filtered by upper respiratory tract defences (nasal hairs, mucous, cilia). They bypass nose → trachea → bronchioles and reach the ALVEOLI, where they can: deposit in alveolar walls, be phagocytosed by alveolar macrophages, enter pulmonary circulation, cause systemic inflammation. PM2.5 causes cardiovascular disease, lung cancer, respiratory disease, and premature death. Larger particles (PM10 — 2.5–10 μm) deposit in bronchioles; even larger particles (>10 μm) trapped in nose. PM2.5 and ultrafine particles (<0.1 μm) reach alveoli.",
+    "pearl": "PM2.5 = Reaches ALVEOLI (most hazardous, smallest). PM10 = deposits in bronchioles/larger airways. >10μm = trapped in nose. PM2.5 safe limit: WHO = 5 μg/m³ (annual); India NAAQS = 40 μg/m³. PM2.5 causes: IHD, stroke, COPD, lung cancer.",
+    "why_wrong": {
+      "B": "Bronchioles trap medium-sized particles (PM10 range, 2.5–10 μm) — PM2.5 is small enough to pass through bronchioles and reach deeper.",
+      "C": "The nose filters large particles (>10 μm) through mucociliary clearance and nasal hairs — PM2.5 bypasses nasal filtration.",
+      "D": "The trachea traps particles larger than those caught in the bronchioles — PM2.5 passes through the trachea without significant deposition."
+    },
+    "subjects_contribution": { "PSM": 100 },
+    "recall_anchor": "PSM", "reasoning_anchor": "Physiology", "verdict": "recall_trap",
+    "verdict_explanation": "Recall anchor: PSM (Park's states PM2.5 reaches alveoli). Reasoning anchor: Physiology (understanding respiratory aerodynamic filtration — particle deposition depends on size; smaller particles have less inertia and reach deeper airways).",
+    "reference": "Park's Textbook of Preventive and Social Medicine — Environmental Health: Air Pollution; Particulate Matter",
+    "years_appeared": [2025], "difficulty": "Easy",
+    "tags": ["PM2.5", "alveoli", "air-pollution", "particulate-matter", "environmental-health", "high-yield"],
+    "has_image": false, "answer_source": "official"
+  },
+  {
+    "id": "q293",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 93,
+    "subject": "PSM", "topic": "Occupational Health", "subtopic": "Needlestick Injury",
+    "question": "A previously vaccinated healthcare worker (HCW) sustains a needle-stick injury from a HBsAg-positive patient. The HCW is a known non-responder. What should be done next?",
+    "options": {
+      "A": "Give 1 dose of HBIG and start a complete Hepatitis B vaccination series",
+      "B": "No further action is required",
+      "C": "Give 2 doses of HBIG — one immediately and another after 4 weeks",
+      "D": "Give 2 doses of HBIG immediately, at separate sites"
+    },
+    "correct": "C",
+    "explanation": "A HBsAg-positive source + vaccinated non-responder (anti-HBs <10 mIU/mL after complete vaccination series) = HIGH RISK of hepatitis B transmission. Management for non-responder after HBsAg-positive exposure (CDC guidelines): Two doses of HBIG — first dose as soon as possible (within 24 hours), second dose 1 month (4 weeks) later. HBIG provides passive immunisation. A revaccination series can also be considered but is not always indicated after known non-responder. Option A (1 dose HBIG + revaccination) is appropriate for first-time non-responders but the standard WHO/CDC guideline for known non-responders is 2 doses of HBIG.",
+    "pearl": "Needlestick injury from HBsAg+ source: Known NON-RESPONDER → 2 doses HBIG (0 and 4 weeks). Responder (anti-HBs >10 mIU/mL) → no action needed. Unknown vaccination status → 1 dose HBIG + begin vaccination series. HBIG within 24 hours is most effective.",
+    "why_wrong": {
+      "A": "1 dose HBIG + revaccination series is appropriate for previously unvaccinated individuals or first-time non-responders — for a known non-responder (failed vaccination), 2 doses of HBIG is the preferred approach.",
+      "B": "No action is incorrect — a known non-responder has no protective antibodies and is at high risk; HBIG is urgently needed.",
+      "D": "Two doses of HBIG at the same time at separate sites is NOT the recommended protocol — the two doses should be administered 4 weeks apart to provide extended passive protection."
+    },
+    "subjects_contribution": { "PSM": 80, "Microbiology": 20 },
+    "recall_anchor": "PSM", "reasoning_anchor": "PSM", "verdict": "true_subject",
+    "reference": "Park's Textbook of Preventive and Social Medicine — Occupational Health: Needlestick Injury; Hepatitis B Prophylaxis",
+    "years_appeared": [2025], "difficulty": "Medium",
+    "tags": ["needlestick-injury", "HBIG", "non-responder", "HBsAg", "occupational-health", "post-exposure-prophylaxis", "high-yield"],
+    "has_image": false, "answer_source": "official"
+  },
+  {
+    "id": "q294",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 94,
+    "subject": "PSM", "topic": "Health Programmes", "subtopic": "NP-NCD Screening",
+    "question": "As per the National Program for Prevention and Control of Non-Communicable Diseases (NP-NCD), which of the following screening activities are NOT done at the Sub-Centre (SC) or Primary Health Centre (PHC) level?",
+    "options": { "A": "VIA for cervical cancer screening", "B": "Visual inspection for oral cancer", "C": "Mammography for screening at primary level", "D": "Screening starts beyond 30 years" },
+    "correct": "C",
+    "explanation": "NP-NCD (National Programme for Prevention and Control of Cancer, Diabetes, CVD & Stroke — previously NPCDCS, now NP-NCD): At SC/PHC level, NCD screening includes: VIA (Visual Inspection with Acetic acid) for cervical cancer = done at PHC level ✓; Oral cancer screening by visual inspection = done at SC/PHC level ✓; Breast cancer screening by Clinical Breast Examination (CBE) = done at PHC level; Screening starts at age 30 years ✓. MAMMOGRAPHY requires specialist equipment and is NOT available at SC/PHC level — it is done at secondary/tertiary level. Answer = C: Mammography is NOT done at SC/PHC level.",
+    "pearl": "NP-NCD screening at PHC: Cervical cancer = VIA (not Pap at PHC), Oral cancer = visual inspection, Breast = CBE (not mammography). Mammography = secondary/tertiary. Age: screening starts at 30 years for all (CBE, VIA, oral). Blood sugar/BP also screened at PHC.",
+    "why_wrong": {
+      "A": "VIA IS performed at PHC level — it requires only acetic acid and good light source, making it feasible at resource-limited settings.",
+      "B": "Visual inspection for oral cancer IS done at SC/PHC level — involves examining oral cavity for white/red patches, ulcers; no equipment needed.",
+      "D": "Screening does start beyond 30 years under NP-NCD — age ≥30 years is the target population for opportunistic NCD screening at PHC."
+    },
+    "subjects_contribution": { "PSM": 100 },
+    "recall_anchor": "PSM", "reasoning_anchor": "PSM", "verdict": "true_subject",
+    "reference": "Park's Textbook of Preventive and Social Medicine — Health Programmes: NP-NCD",
+    "years_appeared": [2025], "difficulty": "Medium",
+    "tags": ["NP-NCD", "mammography", "VIA", "PHC-screening", "oral-cancer", "cervical-cancer", "high-yield"],
+    "has_image": false, "answer_source": "official"
+  },
+  {
+    "id": "q295",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 95,
+    "subject": "PSM", "topic": "Social Medicine", "subtopic": "Family and Health",
+    "question": "Which of the following statements about the roles of the family beyond reproduction are INCORRECT?",
+    "options": {
+      "A": "Providing support during illness",
+      "B": "Influencing cultural and health-related behaviour",
+      "C": "Providing emotional and financial security",
+      "D": "Regulating sexual behaviour and reproduction only"
+    },
+    "correct": "D",
+    "explanation": "The question asks which is INCORRECT about family roles beyond reproduction. Option D states the family's role is 'Regulating sexual behaviour and reproduction ONLY' — this is INCORRECT because the family has many roles BEYOND reproduction: socialisation of children, providing emotional support, financial security, healthcare support, cultural transmission, health-related behaviour modelling. Limiting family roles to 'reproduction only' is factually wrong. Other options (A, B, C) describe genuine additional functions of the family in social medicine. This tests understanding of the multifaceted role of the family unit in health and society.",
+    "pearl": "Family roles (PSM): Reproduction, Socialisation, Economic function, Emotional support, Cultural transmission, Health behaviour modelling, Support during illness. Family = basic unit of society and primary determinant of health behaviour.",
+    "why_wrong": {
+      "A": "Providing support during illness IS a recognised role of the family in social medicine — family caregiving affects health outcomes.",
+      "B": "Influencing cultural and health-related behaviour IS a family function — families transmit health beliefs, dietary habits, and healthcare-seeking behaviour.",
+      "C": "Providing emotional and financial security IS a family function — affecting mental health, nutritional status, and access to healthcare."
+    },
+    "subjects_contribution": { "PSM": 100 },
+    "recall_anchor": "PSM", "reasoning_anchor": "PSM", "verdict": "true_subject",
+    "reference": "Park's Textbook of Preventive and Social Medicine — Social Medicine: Family Structure and Functions",
+    "years_appeared": [2025], "difficulty": "Easy",
+    "tags": ["family-roles", "social-medicine", "socialisation", "beyond-reproduction", "PSM"],
+    "has_image": false, "answer_source": "official"
+  },
+  {
+    "id": "q296",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 96,
+    "subject": "PSM", "topic": "Health Policy", "subtopic": "NITI Aayog Health Index",
+    "question": "Which of the following statements about the NITI Aayog Health Index are INCORRECT?",
+    "options": {
+      "A": "It is used to assess and compare the health performance of different states and UTs",
+      "B": "It is meant only for evaluating government hospitals",
+      "C": "It promotes healthy competition among states to improve health outcomes",
+      "D": "It aids in policy planning to strengthen public health systems, especially primary healthcare"
+    },
+    "correct": "B",
+    "explanation": "NITI Aayog Health Index: a comprehensive ranking tool developed by NITI Aayog with WHO and World Bank support that evaluates health outcomes, governance, processes, and key inputs across Indian states and UTs. The INCORRECT statement is B — the Health Index is NOT meant only for evaluating government hospitals. It assesses overall health system performance at the STATE and UT level, including population health outcomes, key inputs and processes (including quality of private sector, maternal/child health indicators, infectious disease control). Correct statements: A = correct (it compares states and UTs), C = correct (healthy competition between states is an explicit goal), D = correct (used for policy planning and strengthening primary healthcare).",
+    "pearl": "NITI Aayog Health Index: State/UT level health performance ranking. Covers: health outcomes, governance, key inputs/processes. Used for: state comparison, identifying best practices, policy planning. NOT limited to government hospitals — a COMPREHENSIVE population health index.",
+    "why_wrong": {
+      "A": "The Health Index IS used to compare states and UTs on health performance — this is its primary stated purpose.",
+      "C": "Promoting healthy competition among states IS an explicit goal of the NITI Aayog Health Index.",
+      "D": "The Index IS used to aid policy planning for strengthening primary healthcare and public health systems."
+    },
+    "subjects_contribution": { "PSM": 100 },
+    "recall_anchor": "PSM", "reasoning_anchor": "PSM", "verdict": "true_subject",
+    "reference": "Park's Textbook of Preventive and Social Medicine — Health Policy in India: NITI Aayog Health Index",
+    "years_appeared": [2025], "difficulty": "Medium",
+    "tags": ["NITI-Aayog", "Health-Index", "state-health-ranking", "health-policy", "India-health", "PSM"],
+    "has_image": false, "answer_source": "official"
+  },
+  {
+    "id": "q297",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 97,
+    "subject": "PSM", "topic": "Epidemiology", "subtopic": "Incidence Calculation",
+    "question": "A community consists of 500 individuals. Over 2 years, 20 new cases of a certain disease were identified. The total observation time amounted to 950 person-years. What is the incidence rate of this disease in the population?",
+    "options": { "A": "2.1 per 1000 person-years", "B": "2.1 per 100 person-years", "C": "4 per 1000 person-years", "D": "2 per 100 person-years" },
+    "correct": "B",
+    "explanation": "Incidence rate (person-time based) = Number of new cases / Total person-years of observation. Calculation: Incidence rate = 20 cases / 950 person-years = 0.021 cases per person-year = 2.1 per 100 person-years. Note: 0.021 = 2.1/100 (expressed as per 100 person-years) OR 21/1000 person-years. The answer options: A says 2.1 per 1000 (= 0.0021 — incorrect, off by factor of 10). B says 2.1 per 100 person-years (= 0.021 — CORRECT). C says 4 per 1000 (= 0.004 — incorrect). D says 2 per 100 (= 0.02 — close but not 2.1). Answer = B: 2.1 per 100 person-years.",
+    "pearl": "Incidence rate = New cases / Person-years. Here: 20/950 = 0.02105 ≈ 2.1 per 100 person-years. Always match the denominator to the answer options. Person-time method used when individuals contribute different follow-up durations.",
+    "why_wrong": {
+      "A": "2.1 per 1000 person-years = 0.0021 per person-year — this is 10× lower than the calculated rate of 0.021.",
+      "C": "4 per 1000 = 0.004 per person-year — this would correspond to 20/5000 person-years, not 20/950.",
+      "D": "2 per 100 = 0.02 — close but imprecise; the exact calculation gives 20/950 = 2.105 per 100, which rounds to 2.1 per 100."
+    },
+    "subjects_contribution": { "PSM": 100 },
+    "recall_anchor": "PSM", "reasoning_anchor": "PSM", "verdict": "true_subject",
+    "reference": "Park's Textbook of Preventive and Social Medicine — Epidemiology: Incidence Rate; Person-Years Method",
+    "years_appeared": [2025], "difficulty": "Easy",
+    "tags": ["incidence-rate", "person-years", "epidemiology-calculation", "PSM", "high-yield"],
+    "has_image": false, "answer_source": "official"
+  },
+  {
+    "id": "q298",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 98,
+    "subject": "PSM", "topic": "Epidemiology", "subtopic": "Bias and Confounding",
+    "question": "A research study observes that individuals who exercise regularly have a lower risk of developing heart disease. However, those who work out also tend to maintain a healthier diet, which itself lowers heart disease risk. In this scenario, diet serves as a:",
+    "options": { "A": "Mediator", "B": "Effect modifier", "C": "Confounder", "D": "Independent variable" },
+    "correct": "C",
+    "explanation": "In this study: Exposure = exercise, Outcome = heart disease risk, Diet = a third variable. Diet is a CONFOUNDER because: (1) Diet is associated with the exposure (people who exercise also eat healthily), (2) Diet independently affects the outcome (diet → heart disease risk), (3) Diet is NOT on the causal pathway between exercise and heart disease (diet doesn't mediate the effect of exercise). Confounders distort the true association between exposure and outcome. This is different from: Mediator = a variable ON the causal pathway (exercise → weight loss → reduced heart disease, here weight loss mediates). Effect modifier = changes the magnitude/direction of association in different groups. Independent variable = the exposure (exercise).",
+    "pearl": "Confounder: Associated with exposure AND independently affects outcome AND not on causal pathway. Mediator: ON causal pathway between exposure and outcome. Effect modifier: Stratified analysis gives different estimates. Diet (here) = CONFOUNDER (associated with exercise, affects heart disease, but diet is not how exercise works).",
+    "why_wrong": {
+      "A": "A mediator is a variable that lies ON the causal pathway — e.g., if exercise worked through diet (exercise → better diet → less heart disease), then diet would be a mediator. Here, diet is an independent factor associated with exercise, not caused by it.",
+      "B": "An effect modifier (interaction) would cause the association between exercise and heart disease to differ across levels of diet — the question does not describe this.",
+      "D": "The independent variable is the exposure being studied — exercise is the independent variable, not diet."
+    },
+    "subjects_contribution": { "PSM": 100 },
+    "recall_anchor": "PSM", "reasoning_anchor": "PSM", "verdict": "true_subject",
+    "reference": "Park's Textbook of Preventive and Social Medicine — Epidemiology: Confounding; Bias",
+    "years_appeared": [2025], "difficulty": "Medium",
+    "tags": ["confounder", "mediator", "effect-modifier", "epidemiology", "bias", "PSM", "high-yield"],
+    "has_image": false, "answer_source": "official"
+  },
+  {
+    "id": "q299",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 99,
+    "subject": "PSM", "topic": "Epidemiology", "subtopic": "Statistical Concepts",
+    "question": "In a research study, a p-value of 0.03 was found. What does this indicate?",
+    "options": {
+      "A": "There is a 3% probability that the observed result occurred due to chance",
+      "B": "There is 97% confidence that the null hypothesis is true",
+      "C": "The difference observed is not statistically significant",
+      "D": "The null hypothesis is rejected because the chance probability is below 2%"
+    },
+    "correct": "A",
+    "explanation": "P-value = the probability of obtaining the observed results (or more extreme results) IF the null hypothesis were TRUE. A p-value of 0.03 means: there is a 3% probability that the observed difference occurred due to chance alone (assuming null hypothesis is true). Since 0.03 < 0.05 (conventional alpha), the result is statistically significant → we REJECT the null hypothesis. Option A correctly defines p = 0.03. Option B is wrong (97% confidence that null hypothesis is TRUE is inverted — p = 0.03 means we REJECT the null). Option C is wrong (p = 0.03 IS statistically significant at α = 0.05). Option D is wrong — we reject the null because p < 0.05, not because p < 0.02 (0.02 is not the conventional threshold).",
+    "pearl": "P-value = probability of observed result by CHANCE if null hypothesis is TRUE. p < 0.05 → statistically significant → reject null. p = 0.03 means 3% chance of results by chance (NOT 3% chance null is true). Common error: p-value ≠ probability that null hypothesis is correct.",
+    "why_wrong": {
+      "B": "p = 0.03 does NOT mean 97% confidence that null hypothesis is true — it means p = 0.03, so we REJECT the null. Confidence intervals (97% CI) are a separate concept.",
+      "C": "p = 0.03 is LESS than the conventional alpha (0.05) → the result IS statistically significant. 'Not significant' would be p > 0.05.",
+      "D": "The conventional significance threshold is α = 0.05 (5%), not 2%. p = 0.03 < 0.05, so we reject the null based on the conventional threshold, not because p < 0.02."
+    },
+    "subjects_contribution": { "PSM": 100 },
+    "recall_anchor": "PSM", "reasoning_anchor": "PSM", "verdict": "true_subject",
+    "reference": "Park's Textbook of Preventive and Social Medicine — Biostatistics: p-value; Hypothesis Testing",
+    "years_appeared": [2025], "difficulty": "Easy",
+    "tags": ["p-value", "null-hypothesis", "statistical-significance", "biostatistics", "PSM", "high-yield"],
+    "has_image": false, "answer_source": "official"
+  },
+  {
+    "id": "q300",
+    "exam": "INI_CET", "year": 2025, "session": null, "question_number": 100,
+    "subject": "Forensic Medicine", "topic": "Clinical Forensic", "subtopic": "Burns",
+    "question": "Crocodile-like skin is seen in which of the following?",
+    "options": { "A": "Arsenic poisoning", "B": "High voltage shock (10K–12K volts)", "C": "Moist burns", "D": "Chemical burns" },
+    "correct": "B",
+    "explanation": "Crocodile-like skin (crocodile pattern/crocodile-skin pattern) is seen in HIGH VOLTAGE ELECTRICAL BURNS (10,000–12,000 volts). The massive electrical energy causes: charring and carbonisation, drying and splitting of skin → characteristic cracked pattern resembling crocodile or alligator skin. This 'crocodile-skin' appearance is pathognomonic of high-voltage electrical injury. Arsenic poisoning causes: Mee's lines (nails), Aldrich-Mees' lines, rain-drop pigmentation (arsenical melanosis), keratosis palmaris et plantaris — NOT crocodile skin. Moist burns: erythema, blisters, soddened skin. Chemical burns: corrosive skin injury patterns.",
+    "pearl": "High-voltage electrical burns (>1000V): Crocodile-skin pattern (charred, split skin), entry + exit wounds, metallic deposits at entry, internal injuries greater than surface. Lightning burns: Lichtenberg figures (fernlike, pathognomonic). Chemical burns: corrosive pattern, no crocodile skin.",
+    "why_wrong": {
+      "A": "Arsenic poisoning causes rain-drop pigmentation (melanosis with depigmented spots), Mee's lines, keratosis — not crocodile-skin pattern.",
+      "C": "Moist burns show sodden, wrinkled, macerated skin due to moisture/steam — not crocodile-skin pattern.",
+      "D": "Chemical burns (acids/alkalis) cause corrosive damage with colour changes (tannic acid = brown, hydrochloric acid = yellow-green) — not crocodile-skin pattern."
+    },
+    "subjects_contribution": { "Forensic": 100 },
+    "recall_anchor": "Forensic", "reasoning_anchor": "Forensic", "verdict": "true_subject",
+    "reference": "Parikh's Textbook of Medical Jurisprudence — Electrical Burns; High-Voltage Injuries",
+    "years_appeared": [2025], "difficulty": "Easy",
+    "tags": ["crocodile-skin", "high-voltage-burns", "electrical-burns", "forensic-pathology", "high-yield"],
+    "has_image": false, "answer_source": "official"
+  }
+]

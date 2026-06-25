@@ -1,0 +1,988 @@
+[
+  {
+    "id": "q051",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 51,
+    "subject": "ENT",
+    "topic": "Epistaxis",
+    "subtopic": "Sphenopalatine Artery",
+    "question": "A 78-year-old male, known case of diabetes mellitus and hypertension presents with nasal bleeding. Initial management such as packing was not successful in controlling the bleed. Which of the following artery should be ligated to control the bleeding?",
+    "options": {
+      "A": "Sphenopalatine artery",
+      "B": "Anterior ethmoidal artery",
+      "C": "Posterior ethmoidal artery",
+      "D": "Greater palatine artery"
+    },
+    "correct": "A",
+    "explanation": "The sphenopalatine artery (SPA), a branch of the maxillary artery, is the dominant blood supply to the posterior nasal cavity and is the source of most posterior epistaxis, especially in elderly hypertensive patients. When nasal packing fails, endoscopic sphenopalatine artery ligation (or cauterisation) is the first-line surgical intervention. The anterior and posterior ethmoidal arteries supply the superior/anterior nasal cavity and are relevant in anterior epistaxis or trauma from the cribriform plate region. The greater palatine artery is a minor contributor.",
+    "pearl": "Refractory posterior epistaxis → ligate sphenopalatine artery (endoscopically). It supplies 90% of posterior nasal mucosa.",
+    "why_wrong": {
+      "B": "Anterior ethmoidal artery ligation is reserved for refractory anterior epistaxis involving the superior nasal cavity — not the typical posterior epistaxis in an elderly hypertensive.",
+      "C": "Posterior ethmoidal artery is small and a minor contributor to nasal blood supply; it is not the primary vessel targeted for posterior epistaxis.",
+      "D": "Greater palatine artery is a minor contributor to the nasal floor and is not the target for surgical control of posterior epistaxis."
+    },
+    "subjects_contribution": {
+      "ENT": 75,
+      "Anatomy": 25
+    },
+    "recall_anchor": "ENT",
+    "reasoning_anchor": "Anatomy",
+    "verdict": "recall_trap",
+    "verdict_explanation": "ENT texts state the sphenopalatine artery as the target. Anatomy of the nasal blood supply from the maxillary artery explains WHY — SPA is the terminal branch supplying the posterior septum and lateral wall, the Kiesselbach's plexus region being fed by multiple vessels. A student who understands nasal vasculature from Anatomy can derive this.",
+    "reference": "Scott-Brown's Otorhinolaryngology — Epistaxis and Nasal Blood Supply",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["epistaxis", "sphenopalatine-artery", "high-yield", "frequently-repeated"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q052",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 52,
+    "subject": "ENT",
+    "topic": "Nasal Tumors",
+    "subtopic": "Juvenile Nasopharyngeal Angiofibroma",
+    "question": "A 16-year-old male presents with recurrent profuse nasal bleeding in the right nasal cavity. Endoscopy shows a globular mass in the right nasal cavity. CT shows bowing of the posterior wall of maxillary sinus. What is the most probable diagnosis?",
+    "options": {
+      "A": "Juvenile Nasopharyngeal Angiofibroma (JNA)",
+      "B": "Antrochoanal polyp",
+      "C": "Rhinosporidiosis",
+      "D": "Rhinoscleroma"
+    },
+    "correct": "A",
+    "explanation": "Recurrent profuse epistaxis + adolescent male + globular nasopharyngeal/nasal mass + CT showing bowing (Holman-Miller sign = anterior bowing of posterior wall of maxillary sinus/pterygomaxillary space widening) is the classic triad of Juvenile Nasopharyngeal Angiofibroma (JNA). JNA is a benign but locally aggressive vascular fibroma occurring almost exclusively in adolescent males. It arises near the sphenopalatine foramen and expands into adjacent spaces, causing the pathognomonic Holman-Miller sign on CT.",
+    "pearl": "Adolescent male + recurrent profuse epistaxis + posterior maxillary sinus wall bowing (Holman-Miller sign) = JNA. Do NOT biopsy — risk of catastrophic hemorrhage.",
+    "why_wrong": {
+      "B": "Antrochoanal polyp originates from the maxillary antrum and passes through the choana into the nasopharynx; it is pale grey, does NOT cause profuse epistaxis and lacks the vascular CT blush of JNA.",
+      "C": "Rhinosporidiosis presents with bleeding polyps (strawberry-like, containing spores) in the nose; it occurs in adults, often from endemic areas, and does not cause the Holman-Miller sign.",
+      "D": "Rhinoscleroma is a chronic granulomatous infection (Klebsiella rhinoscleromatis) causing nasal crusting and stenosis — not a vascular adolescent-male tumor."
+    },
+    "subjects_contribution": {
+      "ENT": 80,
+      "Anatomy": 20
+    },
+    "recall_anchor": "ENT",
+    "reasoning_anchor": "ENT",
+    "verdict": "true_subject",
+    "verdict_explanation": "JNA is a classic ENT diagnosis with a pathognomonic sign. Both recall and reasoning anchors are ENT.",
+    "reference": "Scott-Brown's Otorhinolaryngology — Juvenile Nasopharyngeal Angiofibroma",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["jna", "nasopharynx", "epistaxis", "holman-miller", "high-yield"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q053",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 53,
+    "subject": "ENT",
+    "topic": "Laryngeal Anatomy",
+    "subtopic": "Pyriform Sinus",
+    "question": "What is the marked structure?",
+    "options": {
+      "A": "Thyroid cartilage",
+      "B": "Pyriform sinus",
+      "C": "Epiglottis",
+      "D": "Vallecula"
+    },
+    "correct": "B",
+    "explanation": "The image shows a laryngoscopic or endoscopic view. The pyriform sinus (piriform recess) is a pear-shaped depression on either side of the laryngeal inlet, lateral to the aryepiglottic folds. It is clinically significant as: (1) a common site for swallowed foreign bodies to lodge, (2) an important site for hypopharyngeal carcinoma. On laryngoscopy, it appears as a bilateral recess lateral to the laryngeal inlet. The vallecula is the depression between the epiglottis and the base of the tongue (anterior).",
+    "pearl": "Pyriform sinus = lateral recess of hypopharynx, lateral to aryepiglottic folds. Foreign body trap + hypopharyngeal cancer site.",
+    "why_wrong": {
+      "A": "Thyroid cartilage is the external laryngeal framework — not visible as a soft-tissue structure on endoscopy in this view.",
+      "C": "Epiglottis is the anterior midline leaf-shaped structure at the laryngeal inlet — it is not a lateral recess.",
+      "D": "Vallecula is the depression between the epiglottis and the tongue base (anterior, midline structure) — not the lateral pyriform recess."
+    },
+    "subjects_contribution": {
+      "ENT": 70,
+      "Anatomy": 30
+    },
+    "recall_anchor": "ENT",
+    "reasoning_anchor": "Anatomy",
+    "verdict": "recall_trap",
+    "verdict_explanation": "ENT texts identify pyriform sinus on endoscopy. Anatomy explains its location: part of the hypopharynx, lateral to the aryepiglottic folds, derived from embryological pharyngeal development. A student who understands pharyngeal anatomy can identify it from structure-location reasoning.",
+    "reference": "Scott-Brown's Otorhinolaryngology — Laryngeal and Hypopharyngeal Anatomy; BD Chaurasia's Human Anatomy — Pharynx",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["pyriform-sinus", "laryngeal-anatomy", "endoscopy"],
+    "has_image": true,
+    "image_category": "clinical_photo",
+    "image_status": "pending",
+    "image_url": "",
+    "image_credit": "",
+    "image_alt": "Laryngoscopic or endoscopic view of the hypopharynx showing the pyriform sinus as a bilateral pear-shaped recess lateral to the aryepiglottic folds, with the laryngeal inlet visible centrally",
+    "answer_source": "official"
+  },
+  {
+    "id": "q054",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 54,
+    "subject": "ENT",
+    "topic": "Hearing Loss",
+    "subtopic": "Conductive Hearing Loss",
+    "question": "A 27-year-old male presents with complaints of recurrent ear infection. Otoscopic examination shows central perforation of tympanic membrane. Tuning fork examination reveals: Rinne negative on left, Rinne positive on right; Weber lateralizes to the left. What is the type and localization of hearing loss?",
+    "options": {
+      "A": "Left Sensorineural Hearing Loss",
+      "B": "Right Sensorineural Hearing Loss",
+      "C": "Left Conductive Hearing Loss",
+      "D": "Right Conductive Hearing Loss"
+    },
+    "correct": "C",
+    "explanation": "Rinne negative (BC > AC) on the left indicates conductive hearing loss (CHL) on the left — bone conduction exceeds air conduction, meaning sound bypasses the conductive mechanism more efficiently. Rinne positive (AC > BC) on the right indicates normal hearing on the right. Weber lateralizes to the LEFT — in CHL, Weber lateralizes to the WORSE (affected) ear because masking noise is absent and the diseased ear perceives bone conduction better without ambient noise interference. Central TM perforation is consistent with chronic otitis media causing left CHL.",
+    "pearl": "Rinne -ve (BC>AC) = CHL ipsilateral. Weber lateralizes to CHL ear (worse ear). Rinne -ve left + Weber left = Left CHL.",
+    "why_wrong": {
+      "A": "Left SNHL would show Rinne positive on both sides (AC>BC even in diseased ear) and Weber lateralizing to the RIGHT (better ear) — the opposite pattern.",
+      "B": "Right SNHL would give Rinne positive on right but negative on left doesn't fit; Weber would lateralize left only if the right had SNHL, but then Rinne right would be positive — inconsistent with this pattern.",
+      "D": "Right CHL would require Rinne negative on the right and Weber lateralizing to the right — neither is present here."
+    },
+    "subjects_contribution": {
+      "ENT": 70,
+      "Physiology": 30
+    },
+    "recall_anchor": "ENT",
+    "reasoning_anchor": "Physiology",
+    "verdict": "recall_trap",
+    "verdict_explanation": "ENT texts provide the rule for interpreting tuning fork tests. Physiology of sound conduction and bone/air pathway explains WHY Rinne is negative in CHL and WHY Weber lateralizes to the affected ear — the physics of bone conduction transmission.",
+    "reference": "Scott-Brown's Otorhinolaryngology — Tuning Fork Tests and Hearing Loss Classification",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["rinne-test", "weber-test", "conductive-hearing-loss", "high-yield", "frequently-repeated"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q055",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 55,
+    "subject": "ENT",
+    "topic": "Laryngeal Cancer",
+    "subtopic": "Laryngectomy",
+    "question": "A 75-year-old male smoker presents with hoarseness of voice and difficulty in swallowing. He has been diagnosed with large advanced SCC and undergoes surgery. What is the most appropriate surgical procedure?",
+    "options": {
+      "A": "Total laryngectomy",
+      "B": "Partial laryngectomy",
+      "C": "Percutaneous tracheostomy",
+      "D": "Standard tracheostomy"
+    },
+    "correct": "A",
+    "explanation": "Large advanced squamous cell carcinoma (SCC) of the larynx — with both hoarseness (glottic involvement) and dysphagia (supraglottic/hypopharyngeal extension) — is managed with total laryngectomy. Partial laryngectomy (hemilaryngectomy or supraglottic laryngectomy) is only possible in early-stage, limited tumors where adequate oncological margins can be maintained while preserving some laryngeal function. Advanced disease (T3/T4) requires total laryngectomy. Tracheostomy alone is palliative airway management — it does not address the tumor.",
+    "pearl": "Advanced laryngeal SCC (T3/T4) = Total laryngectomy. Partial laryngectomy only for early-stage (T1/T2) selected cases.",
+    "why_wrong": {
+      "B": "Partial laryngectomy is reserved for early-stage SCC where the tumor is limited and voice-preserving surgery maintains adequate margins — not feasible in large advanced disease.",
+      "C": "Percutaneous tracheostomy provides emergency airway access but does not treat the malignancy.",
+      "D": "Standard tracheostomy is a palliative/airway measure — not definitive surgical treatment for laryngeal cancer."
+    },
+    "subjects_contribution": {
+      "ENT": 75,
+      "Surgery": 25
+    },
+    "recall_anchor": "ENT",
+    "reasoning_anchor": "ENT",
+    "verdict": "true_subject",
+    "verdict_explanation": "Surgical management of laryngeal SCC by stage is classic ENT oncology. Both anchors are ENT.",
+    "reference": "Scott-Brown's Otorhinolaryngology — Laryngeal Carcinoma and Surgical Management",
+    "years_appeared": [2025],
+    "difficulty": "Easy",
+    "tags": ["laryngeal-cancer", "laryngectomy", "scc", "high-yield"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q056",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 56,
+    "subject": "ENT",
+    "topic": "Middle Ear Disease",
+    "subtopic": "Tympanoplasty",
+    "question": "A 20-year-old patient presents with recurrent ear discharge. On otoscopic examination, the examiner notes complete absence of the tympanic membrane. What is the best option for treatment?",
+    "options": {
+      "A": "Myringoplasty",
+      "B": "Radical mastoidectomy",
+      "C": "Ossiculoplasty",
+      "D": "Tympanoplasty"
+    },
+    "correct": "D",
+    "explanation": "Complete absence of the tympanic membrane (TM) in the context of recurrent discharge suggests chronic otitis media with significant middle ear damage. Tympanoplasty (Wullstein classification Type I–V) involves reconstruction of both the tympanic membrane and, if necessary, the ossicular chain — addressing the full extent of middle ear disease. Myringoplasty only repairs/grafts the tympanic membrane but is indicated for perforations with an intact ossicular chain and no middle ear pathology. With complete TM absence and recurrent discharge, tympanoplasty (a more comprehensive procedure) is appropriate.",
+    "pearl": "Myringoplasty = TM graft only (intact ossicles). Tympanoplasty = TM + middle ear reconstruction. Complete TM absence → Tympanoplasty.",
+    "why_wrong": {
+      "A": "Myringoplasty only grafts the perforated/absent TM without exploring or reconstructing the middle ear — insufficient when there is recurrent discharge and complete TM absence suggesting deeper disease.",
+      "B": "Radical mastoidectomy is performed for cholesteatoma with extensive mastoid disease — not the first-line procedure for simple TM absence with recurrent discharge.",
+      "C": "Ossiculoplasty reconstructs the ossicular chain and is performed as part of or after tympanoplasty — not a standalone first procedure for TM absence."
+    },
+    "subjects_contribution": {
+      "ENT": 90,
+      "Surgery": 10
+    },
+    "recall_anchor": "ENT",
+    "reasoning_anchor": "ENT",
+    "verdict": "true_subject",
+    "verdict_explanation": "Distinguishing myringoplasty from tympanoplasty is standard ENT surgical knowledge. Both anchors are ENT.",
+    "reference": "Scott-Brown's Otorhinolaryngology — Chronic Otitis Media and Tympanoplasty",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["tympanoplasty", "myringoplasty", "chronic-otitis-media", "high-yield"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q057",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 57,
+    "subject": "ENT",
+    "topic": "Hearing Loss",
+    "subtopic": "Pure Tone Audiometry",
+    "question": "A 27-year-old male presents with complaints of reduced hearing in the left ear for 2 months. He denies tinnitus or vertigo. Pure tone audiometry is done, and the audiogram is shown below. Which of the following is the most likely diagnosis?",
+    "options": {
+      "A": "Left ear SNHL",
+      "B": "Left ear CHL",
+      "C": "Right ear mixed hearing loss",
+      "D": "Normal hearing"
+    },
+    "correct": "B",
+    "explanation": "Answer inferred — verify against official key. Clinical context: 27-year-old male with left-sided hearing loss for 2 months, recurrent ear discharge (from context of adjacent questions), no tinnitus or vertigo. This pattern is most consistent with left ear conductive hearing loss (CHL) from chronic otitis media — the audiogram would be expected to show an air-bone gap on the left with preserved bone conduction thresholds. SNHL would show equal reduction in air and bone conduction. The absence of tinnitus and vertigo makes SNHL less likely. Involvement is left-sided, ruling out right-sided diagnoses.",
+    "pearl": "Air-bone gap on PTA = CHL. Equal AC and BC reduction = SNHL. Left CHL in young male with ear discharge = chronic OM most likely.",
+    "why_wrong": {
+      "A": "Left SNHL would show bone and air conduction thresholds both equally reduced on audiogram; no air-bone gap — not the typical picture of recurrent ear discharge.",
+      "C": "Right ear mixed HL would affect the right ear — the patient's complaint is left-sided; right ear not implicated here.",
+      "D": "Normal hearing is excluded by the clinical complaint of reduced hearing in the left ear."
+    },
+    "subjects_contribution": {
+      "ENT": 80,
+      "Physiology": 20
+    },
+    "recall_anchor": "ENT",
+    "reasoning_anchor": "Physiology",
+    "verdict": "recall_trap",
+    "verdict_explanation": "ENT provides the audiogram interpretation rules. Physiology of sound conduction explains the air-bone gap and why CHL shows preserved bone conduction with reduced air conduction.",
+    "reference": "Scott-Brown's Otorhinolaryngology — Pure Tone Audiometry and Hearing Loss",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["pure-tone-audiometry", "conductive-hearing-loss", "audiogram"],
+    "has_image": true,
+    "image_category": "other",
+    "image_status": "pending",
+    "image_url": "",
+    "image_credit": "",
+    "image_alt": "Pure tone audiogram showing left ear hearing thresholds — expected to display an air-bone gap pattern consistent with conductive hearing loss, with bone conduction thresholds within normal limits and elevated air conduction thresholds",
+    "answer_source": "inferred"
+  },
+  {
+    "id": "q058",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 58,
+    "subject": "Forensic Medicine",
+    "topic": "Strangulation",
+    "subtopic": "Throttling",
+    "question": "During an autopsy of a 35-year-old female, the doctor noted bruises below the right angle of the jaw covered with scratches over the upper border and three group bruises on the left side of the neck below the thyroid cartilage, and additional bruises over the shoulder blade, backside of trunk, and hip crests. What is the most likely cause of death?",
+    "options": {
+      "A": "Throttling",
+      "B": "Garroting",
+      "C": "Mugging",
+      "D": "Ligature strangulation"
+    },
+    "correct": "A",
+    "explanation": "Throttling is manual strangulation using hands. The autopsy findings here — bruises and nail scratch marks below the angle of the jaw and grouped fingertip bruises on the lateral neck below the thyroid cartilage — are classic for throttling. The grouped pattern of bruises corresponds to individual fingertip pressures and fingernail scratches. Bruises on the shoulder, back, and hip crests indicate a struggle. Garroting uses a ligature pulled from behind. Ligature strangulation leaves a horizontal, uniform neck mark. Mugging (arm-lock strangulation) uses the crook of the elbow.",
+    "pearl": "Throttling = manual strangulation. Fingertip bruises + nail scratch marks on neck = throttling. Uniform horizontal mark = ligature strangulation.",
+    "why_wrong": {
+      "B": "Garroting involves a ligature twisted from behind with a stick/lever — it leaves ligature marks, not fingertip bruises or nail scratches.",
+      "C": "Mugging uses the assailant's arm/elbow in a choke-hold from behind — marks differ from fingertip bruising pattern.",
+      "D": "Ligature strangulation leaves a horizontal, often uniform groove mark at the level of the ligature — no fingertip bruises or scratch marks."
+    },
+    "subjects_contribution": {
+      "Forensic Medicine": 90,
+      "Pathology": 10
+    },
+    "recall_anchor": "Forensic Medicine",
+    "reasoning_anchor": "Forensic Medicine",
+    "verdict": "true_subject",
+    "verdict_explanation": "Autopsy pattern recognition in strangulation deaths is core Forensic Medicine from Parikh/Reddy. Both anchors are Forensic Medicine.",
+    "reference": "Parikh's Textbook of Medical Jurisprudence — Strangulation and Asphyxial Deaths",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["throttling", "strangulation", "autopsy", "forensic", "high-yield"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q059",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 59,
+    "subject": "Forensic Medicine",
+    "topic": "Sexual Offenses",
+    "subtopic": "Age of Consent and POCSO",
+    "question": "A 16-year-old girl and a 23-year-old man are medically examined after the girl's parents accuse the man of rape. The girl reports that the sexual activity was consensual, and no physical injuries are noted. According to the law, which of the following is the correct statement?",
+    "options": {
+      "A": "Consent is invalid as the girl is under 18 years",
+      "B": "No punishment since the act was consensual",
+      "C": "Parents must prove that the act was non-consensual",
+      "D": "No punishment since there are no injuries"
+    },
+    "correct": "A",
+    "explanation": "Under the Protection of Children from Sexual Offences (POCSO) Act 2012 and the Indian Penal Code (Section 375 IPC), the legal age of consent for sexual activity in India is 18 years. Sexual activity with a person under 18 years constitutes statutory rape regardless of reported consent — because a minor (under 18) is legally incapable of giving valid consent. Physical injuries are NOT required for the offense. The burden of proof is on the accused (reverse burden under POCSO). Therefore, the 16-year-old's consent is legally void.",
+    "pearl": "Age of consent in India = 18 years (POCSO Act). Sexual activity with <18 = statutory rape, consent irrelevant, no injury required.",
+    "why_wrong": {
+      "B": "Consent from a minor under 18 has no legal standing — the act constitutes statutory rape regardless of apparent consent.",
+      "C": "Under POCSO, there is a reverse burden of proof — the accused must prove innocence, not the parents or victim.",
+      "D": "Physical injuries are not required to constitute rape or sexual assault under POCSO — penetrative/sexual assault without injury is still an offense."
+    },
+    "subjects_contribution": {
+      "Forensic Medicine": 95,
+      "Medicine": 5
+    },
+    "recall_anchor": "Forensic Medicine",
+    "reasoning_anchor": "Forensic Medicine",
+    "verdict": "true_subject",
+    "verdict_explanation": "POCSO Act provisions and age of consent are core Forensic Medicine from Parikh/Reddy. Both anchors are Forensic Medicine.",
+    "reference": "Parikh's Textbook of Medical Jurisprudence — POCSO Act 2012 and Sexual Offenses",
+    "years_appeared": [2025],
+    "difficulty": "Easy",
+    "tags": ["pocso", "age-of-consent", "statutory-rape", "medicolegal", "high-yield"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q060",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 60,
+    "subject": "Forensic Medicine",
+    "topic": "Postmortem Changes",
+    "subtopic": "Postmortem Reflexes",
+    "question": "What is ZASKO's phenomenon?",
+    "options": {
+      "A": "Tendon reflex occurring after death",
+      "B": "Blood clotting after death",
+      "C": "Gaping of wound along skin tension lines",
+      "D": "Seeping of blood through bones after death"
+    },
+    "correct": "A",
+    "explanation": "ZASKO's phenomenon refers to the occurrence of deep tendon reflexes (mechanical muscle excitability) after death. In the early postmortem period, muscles and their reflex arcs retain some irritability and can be stimulated mechanically to produce a reflex response. This is a recognised postmortem phenomenon in forensic medicine relevant to estimating time of death and understanding early postmortem changes. It should not be confused with rigor mortis (chemical stiffening) or other postmortem changes.",
+    "pearl": "ZASKO's phenomenon = tendon reflex after death (early postmortem mechanical muscle irritability). A rare but direct exam favourite.",
+    "why_wrong": {
+      "B": "Blood clotting after death refers to postmortem thrombus/clot formation — described by other eponyms, not ZASKO's.",
+      "C": "Gaping of wounds along skin tension lines (Langer's lines) is a wound characteristic — not ZASKO's phenomenon.",
+      "D": "Seeping of blood through bones after death is not a standard forensic eponym associated with ZASKO's phenomenon."
+    },
+    "subjects_contribution": {
+      "Forensic Medicine": 95,
+      "Physiology": 5
+    },
+    "recall_anchor": "Forensic Medicine",
+    "reasoning_anchor": "Forensic Medicine",
+    "verdict": "true_subject",
+    "verdict_explanation": "ZASKO's phenomenon is a direct Forensic Medicine recall from Parikh/Reddy. Both anchors are Forensic Medicine.",
+    "reference": "Parikh's Textbook of Medical Jurisprudence — Postmortem Changes",
+    "years_appeared": [2025],
+    "difficulty": "Hard",
+    "tags": ["zasko-phenomenon", "postmortem-changes", "forensic", "eponym"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q061",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 61,
+    "subject": "Forensic Medicine",
+    "topic": "Medicolegal",
+    "subtopic": "POCSO Act",
+    "question": "Under the POCSO Act 2012, which group is protected by the law?",
+    "options": {
+      "A": "All children under 16 years of age",
+      "B": "All children under 18 years of age",
+      "C": "Girls under 16 years of age",
+      "D": "Girls under 18 years of age"
+    },
+    "correct": "B",
+    "explanation": "The Protection of Children from Sexual Offences (POCSO) Act 2012 protects ALL children — both boys and girls — under the age of 18 years from sexual abuse, sexual harassment, and pornography. The Act is gender-neutral in its definition of a child. The age threshold is 18 years (not 16), and the protection applies irrespective of gender. This is a landmark law with stringent provisions including mandatory reporting and reverse burden of proof.",
+    "pearl": "POCSO 2012: protects ALL children (boys + girls) under 18 years. Gender-neutral. Mandatory reporting by any person aware of abuse.",
+    "why_wrong": {
+      "A": "16 years is not the age threshold under POCSO — the Act defines a child as any person under 18 years.",
+      "C": "POCSO is gender-neutral — it protects both boys and girls, not just girls.",
+      "D": "While the age (18) is correct, restricting protection to girls is wrong — POCSO covers all children regardless of gender."
+    },
+    "subjects_contribution": {
+      "Forensic Medicine": 95,
+      "Medicine": 5
+    },
+    "recall_anchor": "Forensic Medicine",
+    "reasoning_anchor": "Forensic Medicine",
+    "verdict": "true_subject",
+    "verdict_explanation": "POCSO Act provisions are core Forensic Medicine. Both anchors are Forensic Medicine.",
+    "reference": "Parikh's Textbook of Medical Jurisprudence — POCSO Act 2012",
+    "years_appeared": [2025],
+    "difficulty": "Easy",
+    "tags": ["pocso", "medicolegal", "child-protection", "frequently-repeated"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q062",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 62,
+    "subject": "Forensic Medicine",
+    "topic": "Head Trauma",
+    "subtopic": "Diffuse Axonal Injury",
+    "question": "A male patient with recent history of RTA was brought to hospital. His CT scan was normal, but he died within three hours of admission. His autopsy revealed retraction ball appearance and petechial hemorrhages in the corpus callosum. What is the most likely diagnosis?",
+    "options": {
+      "A": "Diffuse vascular injury",
+      "B": "Diffuse axonal injury",
+      "C": "Intracerebral hemorrhage",
+      "D": "None of the above"
+    },
+    "correct": "B",
+    "explanation": "The triad of (1) normal CT scan acutely (DAI may not be visible on CT in early stages), (2) rapid deterioration and death after RTA, and (3) autopsy showing axonal retraction balls and petechial hemorrhages in the corpus callosum is pathognomonic for Diffuse Axonal Injury (DAI). DAI results from shearing forces during rapid deceleration/acceleration that stretch and tear axons — particularly at grey-white matter junctions and the corpus callosum. Axon retraction balls (axonal swellings) form at injured axons within hours. MRI (not CT) detects DAI in survivors.",
+    "pearl": "DAI = RTA + normal CT + axonal retraction balls + petechial hemorrhage in corpus callosum on autopsy. MRI (not CT) diagnoses it in survivors.",
+    "why_wrong": {
+      "A": "Diffuse vascular injury is a severe variant causing multiple haemorrhages throughout the brain — it would typically show blood on CT and is distinct from DAI.",
+      "C": "Intracerebral haemorrhage would be visible on CT scan as a hyperdense area — the CT here is normal.",
+      "D": "A specific diagnosis (DAI) is clearly supported by the findings — 'none of the above' is incorrect."
+    },
+    "subjects_contribution": {
+      "Forensic Medicine": 50,
+      "Pathology": 40,
+      "Medicine": 10
+    },
+    "recall_anchor": "Forensic Medicine",
+    "reasoning_anchor": "Pathology",
+    "verdict": "recall_trap",
+    "verdict_explanation": "Forensic Medicine texts describe DAI in RTA autopsies. Pathology explains the mechanism: shearing forces stretch axons at grey-white junctions, causing axon retraction ball formation (swollen, disconnected axonal ends visible on beta-APP staining). A student who understands axonal injury pathology can derive why CT is negative (no bulk hemorrhage) while histology is diagnostic.",
+    "reference": "Parikh's Textbook of Medical Jurisprudence — Head Injuries and RTA Deaths; Robbins Pathology — Traumatic Brain Injury",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["diffuse-axonal-injury", "rta", "head-trauma", "forensic", "high-yield"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q063",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 63,
+    "subject": "Forensic Medicine",
+    "topic": "Medical Ethics",
+    "subtopic": "End-of-Life Care",
+    "question": "A 68-year-old female presented with breathlessness and poor health status with multiple metastases. On examination, she is awake and anxious. The doctors believed that aggressive chemotherapy, radiotherapy, and ICU admission will not be helpful. However, her daughter insists on 'trying everything'. How should the attending doctor handle this scenario?",
+    "options": {
+      "A": "Convene with family members and consider the patient's needs",
+      "B": "Shift to ICU and start aggressive treatment",
+      "C": "Discharge the patient and shift to palliative care",
+      "D": "Give placebo care to relieve anxiety"
+    },
+    "correct": "A",
+    "explanation": "The key ethical principle here is patient autonomy. The patient is AWAKE and ANXIOUS — she can participate in decision-making. The correct approach is to convene a family meeting that also centres the patient's own wishes, values, and goals of care. The patient's informed preferences must be sought and respected. Aggressive treatment (B) against medical advice and the patient's wishes is ethically inappropriate. Immediate discharge to palliative care (C) without the patient's consent is also premature. Placebo (D) violates informed consent principles.",
+    "pearl": "Awake, competent patient + end-of-life scenario = patient's own wishes MUST be sought and centred. Family desires do not override patient autonomy.",
+    "why_wrong": {
+      "B": "Pursuing aggressive futile treatment solely because the family insists violates the principle of non-maleficence and does not respect the patient's autonomy or best interests.",
+      "C": "Unilateral transfer to palliative care without involving the patient in the decision — even if clinically appropriate — bypasses the patient's right to informed decision-making.",
+      "D": "Administering placebo without disclosure violates the principle of informed consent and patient autonomy."
+    },
+    "subjects_contribution": {
+      "Forensic Medicine": 60,
+      "Medicine": 40
+    },
+    "recall_anchor": "Forensic Medicine",
+    "reasoning_anchor": "Forensic Medicine",
+    "verdict": "true_subject",
+    "verdict_explanation": "Medical ethics in end-of-life situations is examined in Forensic Medicine (medical jurisprudence). Both anchors are Forensic Medicine/Ethics.",
+    "reference": "Parikh's Textbook of Medical Jurisprudence — Medical Ethics and Informed Consent; Principles of Biomedical Ethics",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["medical-ethics", "palliative-care", "patient-autonomy", "end-of-life"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q064",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 64,
+    "subject": "Medicine",
+    "topic": "Cardiology",
+    "subtopic": "Atrial Flutter",
+    "question": "A 65-year-old patient with a history of atrial flutter is being considered for long-term prophylaxis to prevent recurrence. The cardiologist decides to start a calcium channel blocker for rate control and prevention of rapid ventricular response. Which calcium channel blocker is most appropriate for atrial flutter prophylaxis?",
+    "options": {
+      "A": "Amlodipine",
+      "B": "Nifedipine",
+      "C": "Diltiazem",
+      "D": "Felodipine"
+    },
+    "correct": "C",
+    "explanation": "Diltiazem is a non-dihydropyridine (non-DHP) calcium channel blocker that acts on cardiac conduction tissue — slowing SA node automaticity and AV node conduction. It is used for ventricular rate control in atrial flutter and fibrillation. Dihydropyridine CCBs (amlodipine, nifedipine, felodipine) act predominantly on vascular smooth muscle with minimal cardiac conduction effects — they do NOT control ventricular rate in atrial arrhythmias and can actually cause reflex tachycardia.",
+    "pearl": "For rate control in AF/flutter: use NON-DHP CCBs (diltiazem, verapamil). DHP CCBs (amlodipine, nifedipine) = vascular, NOT for arrhythmia rate control.",
+    "why_wrong": {
+      "A": "Amlodipine is a dihydropyridine CCB acting on vascular smooth muscle — it has minimal AV nodal effect and can cause reflex tachycardia; contraindicated for rate control.",
+      "B": "Nifedipine is a dihydropyridine with predominant vasodilatory action and reflex sympathetic activation — worsens tachycardia in flutter/AF.",
+      "D": "Felodipine is a dihydropyridine CCB with high vascular selectivity and no AV nodal effect — inappropriate for rate control."
+    },
+    "subjects_contribution": {
+      "Medicine": 50,
+      "Pharmacology": 50
+    },
+    "recall_anchor": "Medicine",
+    "reasoning_anchor": "Pharmacology",
+    "verdict": "recall_trap",
+    "verdict_explanation": "Medicine (Harrison's) states diltiazem for AF/flutter rate control. Pharmacology explains WHY: non-DHP CCBs block L-type Ca²⁺ channels in AV node (prolonging refractoriness) while DHP CCBs preferentially act on vascular channels. A student who understands CCB pharmacology can derive this without memorizing the clinical guideline.",
+    "reference": "Harrison's Principles of Internal Medicine — Atrial Flutter and AF Management; KD Tripathi Pharmacology — Calcium Channel Blockers",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["atrial-flutter", "diltiazem", "ccb", "rate-control", "high-yield"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q065",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 65,
+    "subject": "Medicine",
+    "topic": "Endocrinology",
+    "subtopic": "Diabetes with Heart Failure",
+    "question": "A diabetic patient on insulin glargine and metformin has persistent hyperglycemia (HbA1c 8.3%) and signs of heart failure. Which is the most appropriate medication to add next?",
+    "options": {
+      "A": "Sitagliptin",
+      "B": "Pioglitazone",
+      "C": "Empagliflozin",
+      "D": "Gliclazide"
+    },
+    "correct": "C",
+    "explanation": "In a diabetic patient with both persistent hyperglycemia and heart failure, empagliflozin (an SGLT2 inhibitor) is the drug of choice. The EMPA-REG OUTCOME trial demonstrated that empagliflozin significantly reduces cardiovascular mortality and HF hospitalisations in patients with T2DM and established CVD. SGLT2 inhibitors reduce preload and afterload via glucosuria-driven osmotic diuresis and natriuresis, benefiting heart failure independently of glucose control. Pioglitazone is absolutely contraindicated in heart failure (causes fluid retention). Sitagliptin is neutral to mildly harmful in HF. Gliclazide has no cardiovascular benefit.",
+    "pearl": "DM + Heart Failure = SGLT2 inhibitor (empagliflozin/dapagliflozin). Pioglitazone is contraindicated in HF. EMPA-REG OUTCOME trial.",
+    "why_wrong": {
+      "A": "Sitagliptin (DPP-4 inhibitor) is glycaemically effective but saxagliptin (a related DPP-4i) increased HF hospitalisations in SAVOR-TIMI; sitagliptin is considered neutral but not the preferred choice in HF.",
+      "B": "Pioglitazone (thiazolidinedione) causes sodium and water retention, worsening heart failure — it is CONTRAINDICATED in patients with symptomatic HF.",
+      "D": "Gliclazide (sulfonylurea) lowers glucose but provides no cardiovascular benefit and carries a risk of hypoglycaemia; not the preferred add-on in diabetic HF."
+    },
+    "subjects_contribution": {
+      "Medicine": 60,
+      "Pharmacology": 40
+    },
+    "recall_anchor": "Medicine",
+    "reasoning_anchor": "Pharmacology",
+    "verdict": "recall_trap",
+    "verdict_explanation": "Medicine (EMPA-REG trial) established empagliflozin as the go-to in DM + HF. Pharmacology explains the mechanism: SGLT2 inhibition causes glucosuria + natriuresis → reduced preload/afterload + ketone body energy utilisation by cardiomyocytes. A student who understands the SGLT2 mechanism can derive the HF benefit.",
+    "reference": "Harrison's Principles of Internal Medicine — Diabetes Management and Cardiovascular Outcomes; KD Tripathi Pharmacology — Antidiabetic Drugs",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["sglt2-inhibitor", "empagliflozin", "heart-failure", "diabetes", "high-yield"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q066",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 66,
+    "subject": "Medicine",
+    "topic": "Cardiology",
+    "subtopic": "Atrial Fibrillation",
+    "question": "A patient with atrial fibrillation (AF) and mitral stenosis presents within 4 hours of symptom onset and is hemodynamically stable. What is the next best step?",
+    "options": {
+      "A": "Ventricular rate control",
+      "B": "Cardioversion",
+      "C": "Anticoagulation",
+      "D": "Wait and watch"
+    },
+    "correct": "B",
+    "explanation": "AF within 4 hours of onset in a hemodynamically stable patient is suitable for cardioversion (rhythm control). With only 4 hours of AF duration, the risk of left atrial thrombus formation is low, making cardioversion without prolonged pre-anticoagulation reasonable (TEE can be done first if uncertain). In mitral stenosis, AF is particularly poorly tolerated because loss of atrial 'kick' and rapid ventricular rates significantly reduce cardiac output through the stenotic mitral valve. Early cardioversion to restore sinus rhythm is therefore the preferred strategy.",
+    "pearl": "AF < 48 hours + hemodynamically stable = cardioversion (rhythm control). AF with MS = particularly poorly tolerated; early cardioversion preferred.",
+    "why_wrong": {
+      "A": "Rate control alone does not restore the atrial contribution to ventricular filling, which is critical in mitral stenosis. Rhythm control (cardioversion) is preferred in MS.",
+      "C": "Anticoagulation alone without cardioversion delays restoration of sinus rhythm — it is necessary but not the primary next step for acute AF <48h.",
+      "D": "Waiting is not appropriate in AF with mitral stenosis, where hemodynamic compromise can progress rapidly if AF is not terminated."
+    },
+    "subjects_contribution": {
+      "Medicine": 75,
+      "Physiology": 25
+    },
+    "recall_anchor": "Medicine",
+    "reasoning_anchor": "Physiology",
+    "verdict": "recall_trap",
+    "verdict_explanation": "Harrison's states cardioversion for recent AF in hemodynamically stable patients. Physiology explains why MS + AF is particularly dangerous: the stenotic mitral valve depends on a longer diastolic filling time (provided by sinus rhythm); tachycardia and loss of atrial contraction dramatically reduces filling and output.",
+    "reference": "Harrison's Principles of Internal Medicine — Atrial Fibrillation Management; Mitral Stenosis Complications",
+    "years_appeared": [2025],
+    "difficulty": "Hard",
+    "tags": ["atrial-fibrillation", "mitral-stenosis", "cardioversion", "high-yield"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q067",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 67,
+    "subject": "Medicine",
+    "topic": "Neurology",
+    "subtopic": "Febrile Seizure",
+    "question": "A 2-year-old child presents to the emergency department with a generalized tonic-clonic seizure lasting 3 minutes associated with high fever (39.5°C). The child has no previous history of seizures or neurological problems. The seizure has now stopped, but the parents are concerned about recurrence. What is the most appropriate immediate management for this febrile seizure?",
+    "options": {
+      "A": "Ethosuximide",
+      "B": "Sodium valproate",
+      "C": "Diazepam",
+      "D": "No antiepileptic medication needed"
+    },
+    "correct": "C",
+    "explanation": "For a febrile seizure in the acute/emergency setting, diazepam is the immediate management drug of choice — whether IV (lorazepam/diazepam) for active seizures or rectal diazepam for out-of-hospital seizure prophylaxis. While simple febrile seizures (brief, generalised, single episode) do not require long-term AED prophylaxis, in the emergency room setting with risk of recurrence during the same febrile illness, diazepam (rectal or IV) is administered. This is acute rescue management, not long-term AED therapy. Ethosuximide treats absence seizures. Sodium valproate is used for long-term epilepsy prophylaxis.",
+    "pearl": "Febrile seizure acute management = diazepam (IV or rectal). Long-term AEDs NOT required for simple febrile seizures.",
+    "why_wrong": {
+      "A": "Ethosuximide is used for absence (petit mal) seizures — it has no role in febrile seizures.",
+      "B": "Sodium valproate is used for long-term epilepsy prophylaxis; it is not the immediate acute-management drug for febrile seizures.",
+      "D": "While long-term AEDs are not needed, the immediate ER management for febrile seizures includes fever control and diazepam for acute seizure management/rescue — not 'no medication at all'."
+    },
+    "subjects_contribution": {
+      "Medicine": 60,
+      "Pharmacology": 40
+    },
+    "recall_anchor": "Medicine",
+    "reasoning_anchor": "Pharmacology",
+    "verdict": "recall_trap",
+    "verdict_explanation": "Medicine/Pediatrics textbooks state diazepam for acute febrile seizure management. Pharmacology explains the mechanism: benzodiazepines potentiate GABA-A receptor activity, rapidly terminating seizure activity. The distinction between acute rescue (diazepam) and long-term prophylaxis (not required for simple febrile seizures) is a pharmacological nuance.",
+    "reference": "Harrison's Principles of Internal Medicine — Febrile Seizures; KD Tripathi Pharmacology — Antiepileptic Drugs",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["febrile-seizure", "diazepam", "pediatric-neurology", "high-yield"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q068",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 68,
+    "subject": "Medicine",
+    "topic": "Cardiology",
+    "subtopic": "Mitral Stenosis",
+    "question": "A 45-year-old female presents with 6-month history of paroxysmal nocturnal dyspnea, palpitations, and breathlessness. JVP is elevated, irregularly irregular pulse, tender hepatomegaly, heaving apex beat, and mid-diastolic murmur at apex. History of acute rheumatic fever. Which of the following statements is FALSE?",
+    "options": {
+      "A": "This patient has an increased risk of stroke",
+      "B": "The 'a' wave is absent in the JVP",
+      "C": "This patient shows features of right heart failure",
+      "D": "Presystolic accentuation is a hallmark feature"
+    },
+    "correct": "D",
+    "explanation": "This patient has mitral stenosis (rheumatic, mid-diastolic murmur at apex) with atrial fibrillation (irregularly irregular pulse). Presystolic accentuation of the mid-diastolic murmur occurs due to atrial contraction (the 'a' kick) in normal sinus rhythm — it DISAPPEARS in atrial fibrillation because there is no coordinated atrial contraction. Since this patient has AF (irregularly irregular pulse), presystolic accentuation will be ABSENT. Calling it a 'hallmark feature' in this patient is therefore FALSE. All other statements are true: AF with MS increases stroke risk (true); absent 'a' wave in JVP is expected in AF (true); elevated JVP + hepatomegaly = right heart failure (true).",
+    "pearl": "MS + AF = presystolic accentuation DISAPPEARS. 'a' wave absent in JVP in AF. Presystolic accentuation only in MS with sinus rhythm.",
+    "why_wrong": {
+      "A": "AF with mitral stenosis carries a very high risk of LA thrombus formation and cardioembolic stroke — TRUE, not the false statement.",
+      "B": "The 'a' wave of the JVP reflects atrial contraction; in AF there is no effective atrial contraction, so the 'a' wave is absent — TRUE, not the false statement.",
+      "C": "Elevated JVP, tender hepatomegaly, and dependent edema are features of right heart failure — these are correctly identified — TRUE, not the false statement."
+    },
+    "subjects_contribution": {
+      "Medicine": 65,
+      "Physiology": 35
+    },
+    "recall_anchor": "Medicine",
+    "reasoning_anchor": "Physiology",
+    "verdict": "recall_trap",
+    "verdict_explanation": "Harrison's states the features of MS. Physiology explains WHY presystolic accentuation disappears in AF: the accentuation is caused by atrial contraction accelerating transmitral flow just before ventricular systole — with no coordinated atrial contraction in AF, this is lost.",
+    "reference": "Harrison's Principles of Internal Medicine — Mitral Stenosis; Ganong's Physiology — Cardiac Cycle and Murmurs",
+    "years_appeared": [2025],
+    "difficulty": "Hard",
+    "tags": ["mitral-stenosis", "atrial-fibrillation", "presystolic-accentuation", "false-statement", "high-yield"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q069",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 69,
+    "subject": "Medicine",
+    "topic": "Endocrinology",
+    "subtopic": "Diabetic Ketoacidosis",
+    "question": "A 15-year-old adolescent with known type 1 diabetes mellitus presents with fatigue, vomiting, and diarrhea. Laboratory findings reveal a random blood glucose of 700 mg/dL, serum sodium of 125 mEq/L, and potassium of 4.2 mEq/L. Which of the following is NOT recommended during the initial management of this patient?",
+    "options": {
+      "A": "Administration of 3% saline",
+      "B": "Initiation of 0.9% normal saline infusion",
+      "C": "Intravenous insulin therapy",
+      "D": "Frequent monitoring of serum potassium levels"
+    },
+    "correct": "A",
+    "explanation": "This patient has DKA (glucose 700 mg/dL, vomiting, fatigue in Type 1 DM). The hyponatremia (Na⁺ 125 mEq/L) is pseudo-hyponatremia from severe hyperglycaemia — for every 100 mg/dL rise in glucose above 100, sodium falls by 1.6 mEq/L; corrected Na = 125 + 1.6 × (700−100)/100 = 125 + 9.6 ≈ 135 mEq/L (normal). Administering 3% hypertonic saline (A) is NOT recommended in DKA hyponatremia because it is dilutional/pseudo-hyponatremia that will self-correct with glucose control and isotonic fluid resuscitation — hypertonic saline risks osmotic demyelination and worsens cerebral oedema risk. IV insulin, potassium monitoring, and fluid resuscitation are all standard DKA management. Note: Option B was not preserved in the source text.",
+    "pearl": "DKA hyponatremia = pseudo-hyponatremia from hyperglycaemia. Do NOT give 3% saline — it corrects with glucose control. Correct Na = Na + 1.6 × (Glu−100)/100.",
+    "why_wrong": {
+      "B": "IV fluid resuscitation (0.9% normal saline) is the FIRST step in DKA management to restore circulating volume — this IS recommended.",
+      "C": "IV insulin therapy is essential to stop ketoacid production and lower glucose — this IS recommended in DKA.",
+      "D": "Potassium monitoring is critical because insulin drives K⁺ intracellularly, causing rapid fall in serum K⁺ — frequent monitoring IS recommended."
+    },
+    "subjects_contribution": {
+      "Medicine": 55,
+      "Biochemistry": 45
+    },
+    "recall_anchor": "Medicine",
+    "reasoning_anchor": "Biochemistry",
+    "verdict": "recall_trap",
+    "verdict_explanation": "Medicine (Harrison's) lists DKA management steps. Biochemistry explains the pseudo-hyponatremia of hyperglycaemia (osmotic shift of water out of cells dilutes Na⁺) and why glucose correction normalises sodium without hypertonic saline. Note: Option B was missing from the raw source text.",
+    "reference": "Harrison's Principles of Internal Medicine — Diabetic Ketoacidosis Management",
+    "years_appeared": [2025],
+    "difficulty": "Hard",
+    "tags": ["dka", "pseudo-hyponatremia", "hyperglycemia", "negative-stem", "high-yield"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q070",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 70,
+    "subject": "Medicine",
+    "topic": "Cardiology",
+    "subtopic": "Atrial Fibrillation",
+    "question": "A patient with an irregularly irregular pulse and palpitations arrives 2.5 hours after symptom onset. No history of diabetes and BP is 160/100 mmHg. What is the next best step?",
+    "options": {
+      "A": "Control ventricular rate with verapamil",
+      "B": "Emergent cardioversion",
+      "C": "Transesophageal echo (TEE)",
+      "D": "Wait and watch"
+    },
+    "correct": "A",
+    "explanation": "This patient has new-onset AF (irregularly irregular pulse, 2.5 hours duration), is hemodynamically stable, and has hypertension (BP 160/100 mmHg). The immediate priority is ventricular rate control to prevent hemodynamic deterioration. Verapamil (non-DHP CCB) slows AV nodal conduction and controls ventricular rate — appropriate in this hemodynamically stable AF patient without WPW or significant LV dysfunction. Emergent cardioversion is reserved for hemodynamically unstable AF. TEE is done before elective cardioversion to rule out LA thrombus if AF duration is uncertain/≥48h. 'Wait and watch' is inappropriate in uncontrolled AF with hypertension.",
+    "pearl": "New AF, hemodynamically stable: rate control first (verapamil or diltiazem or beta-blocker). Emergent cardioversion only if hemodynamically unstable.",
+    "why_wrong": {
+      "B": "Emergent cardioversion is for hemodynamically unstable AF (hypotension, acute HF, angina) — this patient's BP is elevated, not in shock.",
+      "C": "TEE is performed before elective cardioversion when AF duration is uncertain or >48h — not the immediate next step in acute management.",
+      "D": "Uncontrolled AF with rapid ventricular response and hypertension requires active management — watchful waiting risks further hemodynamic compromise."
+    },
+    "subjects_contribution": {
+      "Medicine": 60,
+      "Pharmacology": 40
+    },
+    "recall_anchor": "Medicine",
+    "reasoning_anchor": "Pharmacology",
+    "verdict": "recall_trap",
+    "verdict_explanation": "Harrison's states rate control as first step in stable AF. Pharmacology explains verapamil's AV nodal mechanism and why DHP CCBs (amlodipine) cannot be used for rate control.",
+    "reference": "Harrison's Principles of Internal Medicine — Atrial Fibrillation: Rate vs Rhythm Control",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["atrial-fibrillation", "rate-control", "verapamil", "high-yield"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q071",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 71,
+    "subject": "Medicine",
+    "topic": "Rheumatology",
+    "subtopic": "Rheumatoid Arthritis",
+    "question": "A 36-year-old woman with symmetrical small joint arthritis tests positive for anti-CCP. Which histological feature is most characteristic?",
+    "options": {
+      "A": "Synovial granulomas",
+      "B": "Pannus formation and reactive lymphocytic infiltrate",
+      "C": "Uric acid crystal deposits",
+      "D": "Non-caseating granulomas"
+    },
+    "correct": "B",
+    "explanation": "Anti-CCP (anti-cyclic citrullinated peptide antibody) positivity is the most specific serological marker for Rheumatoid Arthritis (RA). The characteristic histological feature of RA synovium is pannus — a destructive mass of fibroblast-like synoviocytes (FLS) mixed with macrophages, mast cells, and a reactive lymphocytic infiltrate (B cells, T cells, plasma cells forming germinal centre-like structures). Pannus directly invades and erodes cartilage and subchondral bone. This is pathognomonic for RA and explains the joint destruction seen on imaging.",
+    "pearl": "RA histology = pannus (FLS + macrophages) + reactive lymphocytic infiltrate invading cartilage and bone. Anti-CCP = most specific RA antibody.",
+    "why_wrong": {
+      "A": "Synovial granulomas are seen in sarcoidosis affecting joints — not a feature of rheumatoid synovitis.",
+      "C": "Uric acid crystal deposits (monosodium urate) in synovium and cartilage are pathognomonic for gout — not RA.",
+      "D": "Non-caseating granulomas are the histological hallmark of sarcoidosis — not RA."
+    },
+    "subjects_contribution": {
+      "Medicine": 55,
+      "Pathology": 45
+    },
+    "recall_anchor": "Medicine",
+    "reasoning_anchor": "Pathology",
+    "verdict": "recall_trap",
+    "verdict_explanation": "Harrison's describes RA histopathology. Pathology explains the cellular mechanism: how FLS transform to an invasive phenotype, the role of TNF-α and IL-6 in perpetuating pannus, and why lymphocytic aggregates form. A student who understands RA immunopathology from Pathology can reason the histological findings.",
+    "reference": "Harrison's Principles of Internal Medicine — Rheumatoid Arthritis; Robbins Pathology — RA Synovitis and Pannus",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["rheumatoid-arthritis", "pannus", "anti-ccp", "histology", "high-yield"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q072",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 72,
+    "subject": "Medicine",
+    "topic": "Metabolic Bone Disease",
+    "subtopic": "Paget's Disease of Bone",
+    "question": "A 65-year-old man presents with enlarged hat size, shin pain, elevated alkaline phosphatase, and normal calcium and PTH levels. X-ray reveals mixed lytic and sclerotic bone lesions. What is the most likely diagnosis?",
+    "options": {
+      "A": "Paget's disease",
+      "B": "Primary hyperparathyroidism",
+      "C": "Osteomalacia",
+      "D": "Bone metastasis"
+    },
+    "correct": "A",
+    "explanation": "Enlarged hat size (skull enlargement), anterior bowing of tibia causing shin pain, markedly elevated alkaline phosphatase (reflecting osteoblastic activity) with NORMAL calcium and PTH, and mixed lytic/sclerotic ('cotton wool' appearance) lesions on X-ray is the classic triad of Paget's disease of bone. Paget's is caused by dysregulated osteoclast and osteoblast activity, producing disorganised woven bone. Normal calcium distinguishes it from hyperparathyroidism. Bisphosphonates are the treatment of choice.",
+    "pearl": "Paget's disease: enlarged skull/hat size + bowed tibia + ↑↑ALP + normal Ca²⁺/PTH + mixed lytic-sclerotic X-ray. Bisphosphonates for treatment.",
+    "why_wrong": {
+      "B": "Primary hyperparathyroidism causes hypercalcaemia and elevated PTH (with subperiosteal bone resorption on X-ray) — calcium is normal here, ruling this out.",
+      "C": "Osteomalacia presents with generalised bone pain and Looser's zones (pseudofractures) on X-ray; ALP is elevated but calcium is typically low/normal and PTH elevated — no mixed lytic-sclerotic pattern.",
+      "D": "Bone metastasis can show mixed lytic-sclerotic lesions but does not explain the hat enlargement, normal calcium, or the ALP pattern in isolation without a primary malignancy."
+    },
+    "subjects_contribution": {
+      "Medicine": 65,
+      "Pathology": 35
+    },
+    "recall_anchor": "Medicine",
+    "reasoning_anchor": "Pathology",
+    "verdict": "recall_trap",
+    "verdict_explanation": "Harrison's describes Paget's disease clinically. Pathology explains the mechanism: disordered osteoclast recruitment (RANK-RANKL dysregulation) → reactive osteoblast overstimulation → disorganised woven bone → enlarged, weakened, vascular bone. A student who understands bone remodelling pathology can derive why ALP is high and calcium is normal.",
+    "reference": "Harrison's Principles of Internal Medicine — Paget's Disease of Bone; Robbins Pathology — Paget Disease",
+    "years_appeared": [2025],
+    "difficulty": "Easy",
+    "tags": ["paget-disease", "alkaline-phosphatase", "metabolic-bone", "high-yield", "frequently-repeated"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q073",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 73,
+    "subject": "Medicine",
+    "topic": "Nephrology",
+    "subtopic": "CKD Anaemia",
+    "question": "A 64-year-old man with chronic kidney disease presents with pallor, exertional breathlessness, and signs of heart failure. Investigations reveal normocytic anemia. What is the most appropriate next step in management?",
+    "options": {
+      "A": "Oral iron",
+      "B": "Darbepoetin alfa",
+      "C": "Intravenous iron",
+      "D": "Blood transfusion"
+    },
+    "correct": "A",
+    "explanation": "Normocytic anemia in CKD is primarily due to reduced erythropoietin (EPO) production. However, before initiating ESA therapy (darbepoetin alfa), iron deficiency must be excluded and corrected — iron is required for erythropoiesis to respond to ESA. The initial step is to check iron stores (ferritin, TSAT) and replenish if deficient. For non-dialysis CKD patients, oral iron is the first-line iron supplementation. IV iron is preferred in dialysis-dependent patients or those not tolerating/absorbing oral iron. Blood transfusion is reserved for severe symptomatic anemia requiring immediate correction. Darbepoetin is added only after adequate iron stores are confirmed.",
+    "pearl": "CKD anaemia: check iron stores FIRST, then supplement iron (oral for non-dialysis). ESA (darbepoetin) only after iron replete. Transfusion = last resort.",
+    "why_wrong": {
+      "B": "Darbepoetin alfa (ESA) is ineffective without adequate iron stores; it should be added only after iron deficiency is corrected and iron indices are within target range.",
+      "C": "IV iron is preferred in haemodialysis patients or those with oral iron intolerance — not the first-line for non-dialysis CKD.",
+      "D": "Blood transfusion sensitises potential transplant recipients (anti-HLA antibodies) and is reserved for acute severe anaemia requiring immediate correction, not the standard initial management."
+    },
+    "subjects_contribution": {
+      "Medicine": 75,
+      "Physiology": 25
+    },
+    "recall_anchor": "Medicine",
+    "reasoning_anchor": "Medicine",
+    "verdict": "true_subject",
+    "verdict_explanation": "CKD anaemia management sequence (iron before ESA) is a clinical medicine guideline. Both recall and reasoning anchors are Medicine.",
+    "reference": "Harrison's Principles of Internal Medicine — CKD Anaemia and KDIGO Guidelines",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["ckd-anaemia", "darbepoetin", "iron-supplementation", "nephrology"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q074",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 74,
+    "subject": "Medicine",
+    "topic": "Endocrinology",
+    "subtopic": "Acromegaly",
+    "question": "A 42-year-old woman presents with enlarged hands, coarsened facial features, and an increased shoe size. Her IGF-1 level is elevated. Which of the following is the most specific test to confirm the diagnosis?",
+    "options": {
+      "A": "Measurement of IGF-1 alone",
+      "B": "Lack of GH suppression following oral glucose tolerance test (OGTT)",
+      "C": "Lack of IGF-1 suppression after OGTT",
+      "D": "Random growth hormone level"
+    },
+    "correct": "B",
+    "explanation": "Acromegaly is confirmed by demonstrating failure of GH suppression during an oral glucose tolerance test (OGTT). Normally, glucose load suppresses GH to <1 ng/mL (or <0.4 ng/mL by newer assays). In acromegaly, GH fails to suppress (and may paradoxically rise) because the GH-secreting pituitary adenoma is autonomous. Elevated IGF-1 alone (A) is a good screening test but not the most specific confirmatory test. Random GH (D) is unreliable due to pulsatile secretion. IGF-1 does not suppress on OGTT normally — only GH does, making C incorrect.",
+    "pearl": "Acromegaly confirmation = OGTT → GH fails to suppress (remains >1 ng/mL). IGF-1 elevated = screening. OGTT-GH suppression = gold standard confirmation.",
+    "why_wrong": {
+      "A": "Elevated IGF-1 is an excellent screening test reflecting integrated GH secretion, but alone it is not the most specific confirmatory test — other conditions (obesity, puberty) can affect IGF-1.",
+      "C": "IGF-1 is not expected to suppress with OGTT in normal individuals — this is not a physiological response and therefore not a valid confirmatory test.",
+      "D": "Random GH levels are highly variable due to pulsatile secretion; a single high level is non-specific and not confirmatory."
+    },
+    "subjects_contribution": {
+      "Medicine": 60,
+      "Physiology": 40
+    },
+    "recall_anchor": "Medicine",
+    "reasoning_anchor": "Physiology",
+    "verdict": "recall_trap",
+    "verdict_explanation": "Harrison's states OGTT-GH suppression as the gold standard. Physiology explains the mechanism: glucose normally stimulates somatostatin release, which suppresses GH; in acromegaly, autonomous GH secretion from the adenoma bypasses this hypothalamic control, so GH fails to suppress.",
+    "reference": "Harrison's Principles of Internal Medicine — Acromegaly Diagnosis; Ganong's Physiology — GH Regulation",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["acromegaly", "ogtt", "gh-suppression", "igf-1", "high-yield"],
+    "has_image": false,
+    "answer_source": "official"
+  },
+  {
+    "id": "q075",
+    "exam": "NEET_PG",
+    "year": 2025,
+    "session": null,
+    "question_number": 75,
+    "subject": "Medicine",
+    "topic": "Neurology",
+    "subtopic": "Osmotic Demyelination Syndrome",
+    "question": "A 54-year-old man with a history of chronic hyponatremia develops sudden-onset quadriparesis after rapid sodium correction. Which investigation is most appropriate to confirm the diagnosis?",
+    "options": {
+      "A": "Brainstem evoked potential",
+      "B": "Electroencephalogram (EEG)",
+      "C": "MRI of the brain",
+      "D": "Nerve conduction studies"
+    },
+    "correct": "C",
+    "explanation": "Sudden quadriparesis following rapid correction of chronic hyponatremia is the classic presentation of Osmotic Demyelination Syndrome (ODS), previously called Central Pontine Myelinolysis (CPM). ODS occurs when rapid osmotic shifts cause demyelination of the central pons (and sometimes extrapontine sites). MRI of the brain is the investigation of choice — it shows characteristic T2/FLAIR hyperintensity in the central pons ('trident' or 'bat-wing' pattern). CT scan is often normal early. MRI is both the most sensitive and most specific test for confirming ODS.",
+    "pearl": "Rapid correction of chronic hyponatremia → ODS/CPM → quadriparesis. MRI brain = confirmatory (T2 pontine hyperintensity, 'trident sign').",
+    "why_wrong": {
+      "A": "Brainstem evoked potentials can show abnormalities in brainstem dysfunction but are non-specific and not the confirmatory test for ODS.",
+      "B": "EEG measures cortical electrical activity and has no specific role in diagnosing pontine demyelination.",
+      "D": "Nerve conduction studies assess peripheral nerves and are entirely normal in ODS — the lesion is central (pons), not peripheral."
+    },
+    "subjects_contribution": {
+      "Medicine": 70,
+      "Biochemistry": 30
+    },
+    "recall_anchor": "Medicine",
+    "reasoning_anchor": "Medicine",
+    "verdict": "true_subject",
+    "verdict_explanation": "ODS/CPM and its MRI confirmation is a clinical medicine concept from Harrison's. Both anchors are Medicine.",
+    "reference": "Harrison's Principles of Internal Medicine — Osmotic Demyelination Syndrome (Central Pontine Myelinolysis)",
+    "years_appeared": [2025],
+    "difficulty": "Medium",
+    "tags": ["osmotic-demyelination", "cpm", "hyponatremia-correction", "mri", "high-yield"],
+    "has_image": false,
+    "answer_source": "official"
+  }
+]
