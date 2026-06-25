@@ -141,7 +141,7 @@ export function buildFullTaxonomy(): FullTaxonomy {
 // ─── Static params helpers (for Next.js generateStaticParams) ─────────────────
 
 export function getAllSubjectParams(): Array<{ subject: string }> {
-  return getSubjects().map((s) => ({ subject: encodeURIComponent(s) }));
+  return getSubjects().map((s) => ({ subject: s }));
 }
 
 export function getAllTopicParams(): Array<{
@@ -150,8 +150,8 @@ export function getAllTopicParams(): Array<{
 }> {
   return getSubjects().flatMap((s) =>
     getTopics(s).map((t) => ({
-      subject: encodeURIComponent(s),
-      topic: encodeURIComponent(t),
+      subject: s,
+      topic: t,
     }))
   );
 }
@@ -164,9 +164,9 @@ export function getAllSubtopicParams(): Array<{
   return getSubjects().flatMap((s) =>
     getTopics(s).flatMap((t) =>
       getSubtopics(s, t).map((st) => ({
-        subject: encodeURIComponent(s),
-        topic: encodeURIComponent(t),
-        subtopic: encodeURIComponent(st),
+        subject: s,
+        topic: t,
+        subtopic: st,
       }))
     )
   );
@@ -179,9 +179,9 @@ export function getAllQuestionParams(): Array<{
   id: string;
 }> {
   return getAllQuestions().map((q) => ({
-    subject: encodeURIComponent(q.subject),
-    topic: encodeURIComponent(q.topic),
-    subtopic: encodeURIComponent(q.subtopic),
+    subject: q.subject,
+    topic: q.topic,
+    subtopic: q.subtopic,
     id: q.id,
   }));
 }
